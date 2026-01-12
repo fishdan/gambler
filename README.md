@@ -14,8 +14,9 @@ with an "analyze" agent once the data set is complete.
 3. When data collection is complete, run the analyze agent to produce advice.
 
 ## Project layout (initial)
+- bets/         One Speckit project per bet, with a data folder.
 - specs/        Speckit specs and task definitions.
-- data/         Raw and processed data snapshots.
+- agents/       Builder/analyzer agent prompts.
 - analysis/     Agent outputs and final advice.
 - scripts/      Helper scripts for data collection and runs.
 
@@ -29,5 +30,5 @@ local laws and platform terms.
 
 ## Next steps
 - Add a Speckit task template under `specs/`.
-- Define data collection schema and sources.
+- Define bet folder template under `bets/`.
 - Implement the analyzer agent prompt and output format.
