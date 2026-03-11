@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4654],{52686:function(n,u,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/tournament-simulator/TournamentSimulator",function(){return _(97507)}])}},function(n){n.O(0,[7507,2888,9774,179],function(){return n(n.s=52686)}),_N_E=n.O()}]);

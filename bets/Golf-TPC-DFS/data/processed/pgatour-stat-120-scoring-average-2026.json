@@ -1,0 +1,1790 @@
+{
+  "source_url": "https://www.pgatour.com/stats/detail/120",
+  "stat_id": "120",
+  "stat_title": "Scoring Average",
+  "season": "2026",
+  "year": 2026,
+  "last_processed": "Through the Arnold Palmer Invitational presented by Mastercard, Mar 8",
+  "rows": [
+    {
+      "rank": 1,
+      "player_id": "47420",
+      "player_name": "Jake Knapp",
+      "country": "United States",
+      "avg": "68.969",
+      "total_strokes": "1,354",
+      "total_adjustment": "25.377",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 2,
+      "player_id": "28237",
+      "player_name": "Rory McIlroy",
+      "country": "Northern Ireland",
+      "avg": "69.266",
+      "total_strokes": "678",
+      "total_adjustment": "14.657",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 3,
+      "player_id": "46046",
+      "player_name": "Scottie Scheffler",
+      "country": "United States",
+      "avg": "69.483",
+      "total_strokes": "1,357",
+      "total_adjustment": "32.667",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 4,
+      "player_id": "60004",
+      "player_name": "Jacob Bridgeman",
+      "country": "United States",
+      "avg": "69.529",
+      "total_strokes": "1,632",
+      "total_adjustment": "36.693",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 5,
+      "player_id": "50525",
+      "player_name": "Collin Morikawa",
+      "country": "United States",
+      "avg": "69.803",
+      "total_strokes": "1,236",
+      "total_adjustment": "20.448",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 6,
+      "player_id": "52453",
+      "player_name": "Nicolai Højgaard",
+      "country": "Denmark",
+      "avg": "69.812",
+      "total_strokes": "1,106",
+      "total_adjustment": "10.999",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 7,
+      "player_id": "37455",
+      "player_name": "Si Woo Kim",
+      "country": "Republic of Korea",
+      "avg": "69.903",
+      "total_strokes": "1,917",
+      "total_adjustment": "40.288",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 8,
+      "player_id": "59440",
+      "player_name": "Ricky Castillo",
+      "country": "United States",
+      "avg": "69.950",
+      "total_strokes": "1,371",
+      "total_adjustment": "27.997",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 9,
+      "player_id": "37378",
+      "player_name": "Min Woo Lee",
+      "country": "Australia",
+      "avg": "69.976",
+      "total_strokes": "1,367",
+      "total_adjustment": "32.512",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 10,
+      "player_id": "32839",
+      "player_name": "Hideki Matsuyama",
+      "country": "Japan",
+      "avg": "69.982",
+      "total_strokes": "1,652",
+      "total_adjustment": "27.561",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 11,
+      "player_id": "59095",
+      "player_name": "Chris Gotterup",
+      "country": "United States",
+      "avg": "69.994",
+      "total_strokes": "1,516",
+      "total_adjustment": "23.857",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 12,
+      "player_id": "40058",
+      "player_name": "Zac Blair",
+      "country": "United States",
+      "avg": "70.084",
+      "total_strokes": "553",
+      "total_adjustment": "7.670",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 13,
+      "player_id": "59018",
+      "player_name": "Ryan Gerard",
+      "country": "United States",
+      "avg": "70.097",
+      "total_strokes": "1,787",
+      "total_adjustment": "35.521",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 14,
+      "player_id": "24502",
+      "player_name": "Adam Scott",
+      "country": "Australia",
+      "avg": "70.101",
+      "total_strokes": "1,375",
+      "total_adjustment": "27.010",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 15,
+      "player_id": "33204",
+      "player_name": "Shane Lowry",
+      "country": "Ireland",
+      "avg": "70.119",
+      "total_strokes": "963",
+      "total_adjustment": "18.670",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 16,
+      "player_id": "34098",
+      "player_name": "Russell Henley",
+      "country": "United States",
+      "avg": "70.155",
+      "total_strokes": "1,234",
+      "total_adjustment": "28.787",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 17,
+      "player_id": "39335",
+      "player_name": "Kevin Roy",
+      "country": "United States",
+      "avg": "70.201",
+      "total_strokes": "1,173",
+      "total_adjustment": "20.411",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 18,
+      "player_id": "51634",
+      "player_name": "Sahith Theegala",
+      "country": "United States",
+      "avg": "70.205",
+      "total_strokes": "1,927",
+      "total_adjustment": "38.736",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 19,
+      "player_id": "59836",
+      "player_name": "Pierceson Coody",
+      "country": "United States",
+      "avg": "70.212",
+      "total_strokes": "1,786",
+      "total_adjustment": "39.509",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 20,
+      "player_id": "46442",
+      "player_name": "Maverick McNealy",
+      "country": "United States",
+      "avg": "70.266",
+      "total_strokes": "1,522",
+      "total_adjustment": "23.857",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 21,
+      "player_id": "56630",
+      "player_name": "Akshay Bhatia",
+      "country": "United States",
+      "avg": "70.332",
+      "total_strokes": "1,445",
+      "total_adjustment": "31.981",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 22,
+      "player_id": "32102",
+      "player_name": "Rickie Fowler",
+      "country": "United States",
+      "avg": "70.383",
+      "total_strokes": "1,375",
+      "total_adjustment": "32.667",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 23,
+      "player_id": "48117",
+      "player_name": "Kurt Kitayama",
+      "country": "United States",
+      "avg": "70.434",
+      "total_strokes": "1,588",
+      "total_adjustment": "31.989",
+      "total_rounds": "23"
+    },
+    {
+      "rank": 24,
+      "player_id": "34046",
+      "player_name": "Jordan Spieth",
+      "country": "United States",
+      "avg": "70.440",
+      "total_strokes": "1,248",
+      "total_adjustment": "19.915",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 25,
+      "player_id": "57366",
+      "player_name": "Cameron Young",
+      "country": "United States",
+      "avg": "70.443",
+      "total_strokes": "1,386",
+      "total_adjustment": "22.859",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 26,
+      "player_id": "29936",
+      "player_name": "Ryan Fox",
+      "country": "New Zealand",
+      "avg": "70.454",
+      "total_strokes": "1,108",
+      "total_adjustment": "19.264",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 27,
+      "player_id": "34076",
+      "player_name": "Joel Dahmen",
+      "country": "United States",
+      "avg": "70.462",
+      "total_strokes": "1,109",
+      "total_adjustment": "18.394",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 28,
+      "player_id": "52215",
+      "player_name": "Robert MacIntyre",
+      "country": "Scotland",
+      "avg": "70.517",
+      "total_strokes": "1,378",
+      "total_adjustment": "32.336",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 29,
+      "player_id": "50095",
+      "player_name": "Austin Smotherman",
+      "country": "United States",
+      "avg": "70.528",
+      "total_strokes": "1,110",
+      "total_adjustment": "18.449",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 30,
+      "player_id": "51287",
+      "player_name": "Ryo Hisatsune",
+      "country": "Japan",
+      "avg": "70.530",
+      "total_strokes": "1,797",
+      "total_adjustment": "36.789",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 31,
+      "player_id": "57975",
+      "player_name": "Harry Hall",
+      "country": "England",
+      "avg": "70.569",
+      "total_strokes": "1,384",
+      "total_adjustment": "27.386",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 32,
+      "player_id": "25493",
+      "player_name": "Nick Taylor",
+      "country": "Canada",
+      "avg": "70.573",
+      "total_strokes": "1,659",
+      "total_adjustment": "34.748",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 33,
+      "player_id": "65256",
+      "player_name": "David Ford",
+      "country": "United States",
+      "avg": "70.581",
+      "total_strokes": "1,245",
+      "total_adjustment": "25.452",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 34,
+      "player_id": "46464",
+      "player_name": "Jordan Smith",
+      "country": "England",
+      "avg": "70.589",
+      "total_strokes": "1,246",
+      "total_adjustment": "24.594",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 35,
+      "player_id": "40026",
+      "player_name": "Daniel Berger",
+      "country": "United States",
+      "avg": "70.616",
+      "total_strokes": "1,802",
+      "total_adjustment": "34.007",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 36,
+      "player_id": "35296",
+      "player_name": "Haotong Li",
+      "country": "People’s Rep of China",
+      "avg": "70.661",
+      "total_strokes": "1,390",
+      "total_adjustment": "23.224",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 37,
+      "player_id": "59143",
+      "player_name": "Mac Meissner",
+      "country": "United States",
+      "avg": "70.680",
+      "total_strokes": "1,251",
+      "total_adjustment": "21.246",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 38,
+      "player_id": "28252",
+      "player_name": "Seamus Power",
+      "country": "Ireland",
+      "avg": "70.683",
+      "total_strokes": "1,250",
+      "total_adjustment": "22.301",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 39,
+      "player_id": "39327",
+      "player_name": "Ben Silverman",
+      "country": "Canada",
+      "avg": "70.688",
+      "total_strokes": "558",
+      "total_adjustment": "7.502",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 40,
+      "player_id": "34099",
+      "player_name": "Harris English",
+      "country": "United States",
+      "avg": "70.717",
+      "total_strokes": "1,662",
+      "total_adjustment": "35.212",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 41,
+      "player_id": "48081",
+      "player_name": "Xander Schauffele",
+      "country": "United States",
+      "avg": "70.734",
+      "total_strokes": "1,252",
+      "total_adjustment": "21.209",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 42,
+      "player_id": "60386",
+      "player_name": "Sudarshan Yellamaraju",
+      "country": "Canada",
+      "avg": "70.746",
+      "total_strokes": "1,599",
+      "total_adjustment": "28.152",
+      "total_rounds": "23"
+    },
+    {
+      "rank": 43,
+      "player_id": "40098",
+      "player_name": "Matt Fitzpatrick",
+      "country": "England",
+      "avg": "70.776",
+      "total_strokes": "1,383",
+      "total_adjustment": "32.512",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 44,
+      "player_id": "55893",
+      "player_name": "Sam Stevens",
+      "country": "United States",
+      "avg": "70.791",
+      "total_strokes": "1,803",
+      "total_adjustment": "37.564",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 45,
+      "player_id": "50286",
+      "player_name": "A.J. Ewart",
+      "country": "Canada",
+      "avg": "70.807",
+      "total_strokes": "1,531",
+      "total_adjustment": "26.763",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 46,
+      "player_id": "30911",
+      "player_name": "Tommy Fleetwood",
+      "country": "England",
+      "avg": "70.830",
+      "total_strokes": "834",
+      "total_adjustment": "15.957",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 47,
+      "player_id": "39546",
+      "player_name": "Keith Mitchell",
+      "country": "United States",
+      "avg": "70.837",
+      "total_strokes": "1,947",
+      "total_adjustment": "36.446",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 48,
+      "player_id": "45522",
+      "player_name": "Christiaan Bezuidenhout",
+      "country": "South Africa",
+      "avg": "70.843",
+      "total_strokes": "1,250",
+      "total_adjustment": "25.172",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 49,
+      "player_id": "48001",
+      "player_name": "Zach Bauchou",
+      "country": "United States",
+      "avg": "70.846",
+      "total_strokes": "1,669",
+      "total_adjustment": "31.304",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 49,
+      "player_id": "28723",
+      "player_name": "John Parry",
+      "country": "England",
+      "avg": "70.846",
+      "total_strokes": "1,669",
+      "total_adjustment": "31.304",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 49,
+      "player_id": "36699",
+      "player_name": "Patrick Rodgers",
+      "country": "United States",
+      "avg": "70.846",
+      "total_strokes": "1,946",
+      "total_adjustment": "37.686",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 52,
+      "player_id": "54628",
+      "player_name": "Lee Hodges",
+      "country": "United States",
+      "avg": "70.854",
+      "total_strokes": "904",
+      "total_adjustment": "17.104",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 53,
+      "player_id": "32757",
+      "player_name": "Patton Kizzire",
+      "country": "United States",
+      "avg": "70.863",
+      "total_strokes": "1,045",
+      "total_adjustment": "17.945",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 54,
+      "player_id": "52686",
+      "player_name": "Rasmus Højgaard",
+      "country": "Denmark",
+      "avg": "70.864",
+      "total_strokes": "1,251",
+      "total_adjustment": "24.550",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 55,
+      "player_id": "54591",
+      "player_name": "Ben Griffin",
+      "country": "United States",
+      "avg": "70.882",
+      "total_strokes": "1,524",
+      "total_adjustment": "35.393",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 56,
+      "player_id": "63454",
+      "player_name": "Johnny Keefer",
+      "country": "United States",
+      "avg": "70.939",
+      "total_strokes": "1,255",
+      "total_adjustment": "21.903",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 56,
+      "player_id": "36689",
+      "player_name": "Brooks Koepka",
+      "country": "United States",
+      "avg": "70.939",
+      "total_strokes": "702",
+      "total_adjustment": "7.385",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 58,
+      "player_id": "46340",
+      "player_name": "Alex Smalley",
+      "country": "United States",
+      "avg": "70.941",
+      "total_strokes": "1,526",
+      "total_adjustment": "34.712",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 59,
+      "player_id": "48153",
+      "player_name": "Matthieu Pavon",
+      "country": "France",
+      "avg": "70.947",
+      "total_strokes": "1,532",
+      "total_adjustment": "28.824",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 60,
+      "player_id": "57259",
+      "player_name": "Dan Brown",
+      "country": "England",
+      "avg": "70.949",
+      "total_strokes": "1,185",
+      "total_adjustment": "21.133",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 61,
+      "player_id": "49947",
+      "player_name": "Taylor Moore",
+      "country": "United States",
+      "avg": "70.962",
+      "total_strokes": "1,116",
+      "total_adjustment": "19.388",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 62,
+      "player_id": "50188",
+      "player_name": "S.H. Kim",
+      "country": "Republic of Korea",
+      "avg": "70.998",
+      "total_strokes": "1,535",
+      "total_adjustment": "26.963",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 63,
+      "player_id": "50497",
+      "player_name": "Adrien Dumont de Chassart",
+      "country": "Belgium",
+      "avg": "71.005",
+      "total_strokes": "1,395",
+      "total_adjustment": "25.101",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 64,
+      "player_id": "37338",
+      "player_name": "Zecheng Dou",
+      "country": "People’s Rep of China",
+      "avg": "71.010",
+      "total_strokes": "1,675",
+      "total_adjustment": "29.231",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 65,
+      "player_id": "36326",
+      "player_name": "David Lipsky",
+      "country": "United States",
+      "avg": "71.064",
+      "total_strokes": "974",
+      "total_adjustment": "20.899",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 66,
+      "player_id": "51950",
+      "player_name": "Max McGreevy",
+      "country": "United States",
+      "avg": "71.065",
+      "total_strokes": "1,670",
+      "total_adjustment": "35.571",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 67,
+      "player_id": "39977",
+      "player_name": "Max Homa",
+      "country": "United States",
+      "avg": "71.098",
+      "total_strokes": "1,255",
+      "total_adjustment": "24.771",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 68,
+      "player_id": "46717",
+      "player_name": "Viktor Hovland",
+      "country": "Norway",
+      "avg": "71.145",
+      "total_strokes": "1,118",
+      "total_adjustment": "20.314",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 69,
+      "player_id": "55182",
+      "player_name": "Tom Kim",
+      "country": "Republic of Korea",
+      "avg": "71.148",
+      "total_strokes": "1,678",
+      "total_adjustment": "29.552",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 70,
+      "player_id": "59141",
+      "player_name": "Matt McCarty",
+      "country": "United States",
+      "avg": "71.149",
+      "total_strokes": "1,814",
+      "total_adjustment": "35.863",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 71,
+      "player_id": "47983",
+      "player_name": "Chad Ramey",
+      "country": "United States",
+      "avg": "71.167",
+      "total_strokes": "1,538",
+      "total_adjustment": "27.681",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 72,
+      "player_id": "40250",
+      "player_name": "Taylor Pendrith",
+      "country": "Canada",
+      "avg": "71.179",
+      "total_strokes": "1,464",
+      "total_adjustment": "30.755",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 73,
+      "player_id": "47917",
+      "player_name": "Takumi Kanaya",
+      "country": "Japan",
+      "avg": "71.232",
+      "total_strokes": "1,330",
+      "total_adjustment": "23.400",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 74,
+      "player_id": "58168",
+      "player_name": "Davis Thompson",
+      "country": "United States",
+      "avg": "71.235",
+      "total_strokes": "1,330",
+      "total_adjustment": "23.469",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 75,
+      "player_id": "35658",
+      "player_name": "Kris Ventura",
+      "country": "Norway",
+      "avg": "71.238",
+      "total_strokes": "770",
+      "total_adjustment": "13.614",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 76,
+      "player_id": "35450",
+      "player_name": "Patrick Cantlay",
+      "country": "United States",
+      "avg": "71.244",
+      "total_strokes": "1,109",
+      "total_adjustment": "30.900",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 77,
+      "player_id": "35461",
+      "player_name": "Beau Hossler",
+      "country": "United States",
+      "avg": "71.246",
+      "total_strokes": "1,049",
+      "total_adjustment": "19.696",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 78,
+      "player_id": "52955",
+      "player_name": "Ludvig Åberg",
+      "country": "Sweden",
+      "avg": "71.252",
+      "total_strokes": "1,113",
+      "total_adjustment": "27.024",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 79,
+      "player_id": "29725",
+      "player_name": "Tony Finau",
+      "country": "United States",
+      "avg": "71.271",
+      "total_strokes": "1,324",
+      "total_adjustment": "30.151",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 80,
+      "player_id": "36799",
+      "player_name": "Stephan Jaeger",
+      "country": "Germany",
+      "avg": "71.293",
+      "total_strokes": "1,186",
+      "total_adjustment": "25.976",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 81,
+      "player_id": "46414",
+      "player_name": "Aaron Rai",
+      "country": "England",
+      "avg": "71.307",
+      "total_strokes": "1,120",
+      "total_adjustment": "20.917",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 82,
+      "player_id": "61522",
+      "player_name": "Michael Brennan",
+      "country": "United States",
+      "avg": "71.317",
+      "total_strokes": "1,329",
+      "total_adjustment": "26.029",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 83,
+      "player_id": "22405",
+      "player_name": "Justin Rose",
+      "country": "England",
+      "avg": "71.319",
+      "total_strokes": "1,045",
+      "total_adjustment": "24.791",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 84,
+      "player_id": "28089",
+      "player_name": "Jason Day",
+      "country": "Australia",
+      "avg": "71.328",
+      "total_strokes": "1,115",
+      "total_adjustment": "26.244",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 85,
+      "player_id": "33968",
+      "player_name": "Thorbjørn Olesen",
+      "country": "Denmark",
+      "avg": "71.342",
+      "total_strokes": "565",
+      "total_adjustment": "5.735",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 86,
+      "player_id": "47995",
+      "player_name": "Davis Riley",
+      "country": "United States",
+      "avg": "71.345",
+      "total_strokes": "1,261",
+      "total_adjustment": "23.207",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 87,
+      "player_id": "40115",
+      "player_name": "Adam Svensson",
+      "country": "Canada",
+      "avg": "71.346",
+      "total_strokes": "1,052",
+      "total_adjustment": "18.197",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 88,
+      "player_id": "52375",
+      "player_name": "Doug Ghim",
+      "country": "United States",
+      "avg": "71.348",
+      "total_strokes": "1,191",
+      "total_adjustment": "21.920",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 89,
+      "player_id": "35506",
+      "player_name": "Mackenzie Hughes",
+      "country": "Canada",
+      "avg": "71.364",
+      "total_strokes": "1,326",
+      "total_adjustment": "29.924",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 90,
+      "player_id": "57900",
+      "player_name": "Chandler Phillips",
+      "country": "United States",
+      "avg": "71.366",
+      "total_strokes": "1,260",
+      "total_adjustment": "24.594",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 91,
+      "player_id": "27349",
+      "player_name": "Alex Noren",
+      "country": "Sweden",
+      "avg": "71.379",
+      "total_strokes": "1,187",
+      "total_adjustment": "26.446",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 92,
+      "player_id": "54304",
+      "player_name": "Karl Vilips",
+      "country": "Australia",
+      "avg": "71.401",
+      "total_strokes": "840",
+      "total_adjustment": "16.813",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 93,
+      "player_id": "29221",
+      "player_name": "Webb Simpson",
+      "country": "United States",
+      "avg": "71.434",
+      "total_strokes": "568",
+      "total_adjustment": "3.475",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 94,
+      "player_id": "54783",
+      "player_name": "Dylan Wu",
+      "country": "United States",
+      "avg": "71.435",
+      "total_strokes": "1,260",
+      "total_adjustment": "25.826",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 95,
+      "player_id": "24024",
+      "player_name": "Zach Johnson",
+      "country": "United States",
+      "avg": "71.436",
+      "total_strokes": "556",
+      "total_adjustment": "15.484",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 96,
+      "player_id": "35532",
+      "player_name": "Tom Hoge",
+      "country": "United States",
+      "avg": "71.446",
+      "total_strokes": "1,539",
+      "total_adjustment": "32.804",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 97,
+      "player_id": "47591",
+      "player_name": "Eric Cole",
+      "country": "United States",
+      "avg": "71.459",
+      "total_strokes": "1,263",
+      "total_adjustment": "23.254",
+      "total_rounds": "18"
+    },
+    {
+      "rank": null,
+      "player_id": null,
+      "player_name": null,
+      "country": null,
+      "avg": null,
+      "total_strokes": null,
+      "total_adjustment": null,
+      "total_rounds": null
+    },
+    {
+      "rank": 98,
+      "player_id": "51349",
+      "player_name": "Nico Echavarria",
+      "country": "Colombia",
+      "avg": "71.474",
+      "total_strokes": "1,474",
+      "total_adjustment": "26.949",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 99,
+      "player_id": "49960",
+      "player_name": "Sepp Straka",
+      "country": "Austria",
+      "avg": "71.476",
+      "total_strokes": "1,328",
+      "total_adjustment": "30.036",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 100,
+      "player_id": "51977",
+      "player_name": "Max Greyserman",
+      "country": "United States",
+      "avg": "71.483",
+      "total_strokes": "1,397",
+      "total_adjustment": "32.653",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 101,
+      "player_id": "34021",
+      "player_name": "Bud Cauley",
+      "country": "United States",
+      "avg": "71.498",
+      "total_strokes": "1,472",
+      "total_adjustment": "29.463",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 102,
+      "player_id": "55573",
+      "player_name": "John VanDerLaan",
+      "country": "United States",
+      "avg": "71.537",
+      "total_strokes": "1,338",
+      "total_adjustment": "21.207",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 103,
+      "player_id": "57362",
+      "player_name": "Austin Eckroat",
+      "country": "United States",
+      "avg": "71.539",
+      "total_strokes": "1,335",
+      "total_adjustment": "24.246",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 104,
+      "player_id": "49855",
+      "player_name": "Kristoffer Reitan",
+      "country": "Norway",
+      "avg": "71.541",
+      "total_strokes": "990",
+      "total_adjustment": "11.570",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 105,
+      "player_id": "27214",
+      "player_name": "Kevin Streelman",
+      "country": "United States",
+      "avg": "71.551",
+      "total_strokes": "911",
+      "total_adjustment": "19.169",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 106,
+      "player_id": "51894",
+      "player_name": "Vince Whaley",
+      "country": "United States",
+      "avg": "71.594",
+      "total_strokes": "1,196",
+      "total_adjustment": "21.097",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 107,
+      "player_id": "57586",
+      "player_name": "Jesper Svensson",
+      "country": "Sweden",
+      "avg": "71.602",
+      "total_strokes": "771",
+      "total_adjustment": "16.618",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 108,
+      "player_id": "66743",
+      "player_name": "Luke Clanton",
+      "country": "United States",
+      "avg": "71.614",
+      "total_strokes": "776",
+      "total_adjustment": "11.759",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 109,
+      "player_id": "34587",
+      "player_name": "Chan Kim",
+      "country": "United States",
+      "avg": "71.641",
+      "total_strokes": "772",
+      "total_adjustment": "16.046",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 110,
+      "player_id": "47504",
+      "player_name": "Sam Burns",
+      "country": "United States",
+      "avg": "71.656",
+      "total_strokes": "978",
+      "total_adjustment": "25.183",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 111,
+      "player_id": "51766",
+      "player_name": "Wyndham Clark",
+      "country": "United States",
+      "avg": "71.677",
+      "total_strokes": "1,397",
+      "total_adjustment": "36.544",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 112,
+      "player_id": "39975",
+      "player_name": "Michael Kim",
+      "country": "United States",
+      "avg": "71.680",
+      "total_strokes": "1,477",
+      "total_adjustment": "28.285",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 113,
+      "player_id": "52689",
+      "player_name": "Rasmus Neergaard-Petersen",
+      "country": "Denmark",
+      "avg": "71.713",
+      "total_strokes": "1,133",
+      "total_adjustment": "14.404",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 114,
+      "player_id": "39997",
+      "player_name": "Corey Conners",
+      "country": "Canada",
+      "avg": "71.720",
+      "total_strokes": "1,270",
+      "total_adjustment": "20.965",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 115,
+      "player_id": "34256",
+      "player_name": "Andrew Putnam",
+      "country": "United States",
+      "avg": "71.731",
+      "total_strokes": "847",
+      "total_adjustment": "13.771",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 116,
+      "player_id": "47993",
+      "player_name": "Denny McCarthy",
+      "country": "United States",
+      "avg": "71.800",
+      "total_strokes": "1,546",
+      "total_adjustment": "33.608",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 117,
+      "player_id": "63121",
+      "player_name": "William Mouw",
+      "country": "United States",
+      "avg": "71.839",
+      "total_strokes": "1,059",
+      "total_adjustment": "18.588",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 118,
+      "player_id": "57364",
+      "player_name": "Michael Thorbjornsen",
+      "country": "United States",
+      "avg": "71.844",
+      "total_strokes": "1,482",
+      "total_adjustment": "26.717",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 119,
+      "player_id": "36801",
+      "player_name": "Mark Hubbard",
+      "country": "United States",
+      "avg": "71.866",
+      "total_strokes": "1,483",
+      "total_adjustment": "26.193",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 120,
+      "player_id": "57123",
+      "player_name": "Steven Fisk",
+      "country": "United States",
+      "avg": "71.877",
+      "total_strokes": "1,052",
+      "total_adjustment": "26.151",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 121,
+      "player_id": "52513",
+      "player_name": "Carson Young",
+      "country": "United States",
+      "avg": "71.890",
+      "total_strokes": "844",
+      "total_adjustment": "18.677",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 122,
+      "player_id": "54788",
+      "player_name": "Chandler Blanchet",
+      "country": "United States",
+      "avg": "71.916",
+      "total_strokes": "1,061",
+      "total_adjustment": "17.734",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 123,
+      "player_id": "23108",
+      "player_name": "Matt Kuchar",
+      "country": "United States",
+      "avg": "71.917",
+      "total_strokes": "561",
+      "total_adjustment": "14.336",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 124,
+      "player_id": "29535",
+      "player_name": "Brice Garnett",
+      "country": "United States",
+      "avg": "71.922",
+      "total_strokes": "1,203",
+      "total_adjustment": "19.681",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 125,
+      "player_id": "39324",
+      "player_name": "J.J. Spaun",
+      "country": "United States",
+      "avg": "71.934",
+      "total_strokes": "990",
+      "total_adjustment": "17.079",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 126,
+      "player_id": "33141",
+      "player_name": "Keegan Bradley",
+      "country": "United States",
+      "avg": "71.947",
+      "total_strokes": "991",
+      "total_adjustment": "16.253",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 127,
+      "player_id": "64442",
+      "player_name": "Gordon Sargent",
+      "country": "United States",
+      "avg": "71.956",
+      "total_strokes": "918",
+      "total_adjustment": "17.428",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 128,
+      "player_id": "51997",
+      "player_name": "Andrew Novak",
+      "country": "United States",
+      "avg": "71.960",
+      "total_strokes": "1,480",
+      "total_adjustment": "31.151",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 129,
+      "player_id": "37275",
+      "player_name": "Sam Ryder",
+      "country": "United States",
+      "avg": "71.983",
+      "total_strokes": "846",
+      "total_adjustment": "17.797",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 130,
+      "player_id": "52666",
+      "player_name": "Sami Valimaki",
+      "country": "Finland",
+      "avg": "71.986",
+      "total_strokes": "1,337",
+      "total_adjustment": "30.730",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 131,
+      "player_id": "54607",
+      "player_name": "Danny Walker",
+      "country": "United States",
+      "avg": "72.062",
+      "total_strokes": "1,347",
+      "total_adjustment": "22.173",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 132,
+      "player_id": "34371",
+      "player_name": "Adrien Saddier",
+      "country": "France",
+      "avg": "72.066",
+      "total_strokes": "1,274",
+      "total_adjustment": "23.189",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 133,
+      "player_id": "31323",
+      "player_name": "Gary Woodland",
+      "country": "United States",
+      "avg": "72.081",
+      "total_strokes": "992",
+      "total_adjustment": "17.128",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 134,
+      "player_id": "49771",
+      "player_name": "J.T. Poston",
+      "country": "United States",
+      "avg": "72.093",
+      "total_strokes": "1,127",
+      "total_adjustment": "26.485",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 135,
+      "player_id": "29420",
+      "player_name": "Billy Horschel",
+      "country": "United States",
+      "avg": "72.094",
+      "total_strokes": "1,696",
+      "total_adjustment": "34.261",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 136,
+      "player_id": "51600",
+      "player_name": "Jimmy Stanger",
+      "country": "United States",
+      "avg": "72.095",
+      "total_strokes": "777",
+      "total_adjustment": "16.046",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 137,
+      "player_id": "49120",
+      "player_name": "Kensei Hirata",
+      "country": "Japan",
+      "avg": "72.112",
+      "total_strokes": "1,348",
+      "total_adjustment": "22.125",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 138,
+      "player_id": "34466",
+      "player_name": "Peter Malnati",
+      "country": "United States",
+      "avg": "72.116",
+      "total_strokes": "1,064",
+      "total_adjustment": "17.734",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 139,
+      "player_id": "59567",
+      "player_name": "Emilio Gonzalez",
+      "country": "Mexico",
+      "avg": "72.121",
+      "total_strokes": "848",
+      "total_adjustment": "17.457",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 140,
+      "player_id": "32070",
+      "player_name": "Rafael Campos",
+      "country": "Puerto Rico",
+      "avg": "72.141",
+      "total_strokes": "1,133",
+      "total_adjustment": "21.260",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 140,
+      "player_id": "31646",
+      "player_name": "Emiliano Grillo",
+      "country": "Argentina",
+      "avg": "72.141",
+      "total_strokes": "1,341",
+      "total_adjustment": "29.678",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 142,
+      "player_id": "48867",
+      "player_name": "Matti Schmid",
+      "country": "Germany",
+      "avg": "72.170",
+      "total_strokes": "1,909",
+      "total_adjustment": "39.598",
+      "total_rounds": "27"
+    },
+    {
+      "rank": 143,
+      "player_id": "49766",
+      "player_name": "Hank Lebioda",
+      "country": "United States",
+      "avg": "72.187",
+      "total_strokes": "1,347",
+      "total_adjustment": "24.555",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 144,
+      "player_id": "35310",
+      "player_name": "Lanto Griffin",
+      "country": "United States",
+      "avg": "72.291",
+      "total_strokes": "638",
+      "total_adjustment": "12.621",
+      "total_rounds": "9"
+    },
+    {
+      "rank": 145,
+      "player_id": "59006",
+      "player_name": "Davis Chatfield",
+      "country": "United States",
+      "avg": "72.329",
+      "total_strokes": "1,136",
+      "total_adjustment": "21.260",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 146,
+      "player_id": "51696",
+      "player_name": "Rico Hoey",
+      "country": "Philippines",
+      "avg": "72.380",
+      "total_strokes": "1,498",
+      "total_adjustment": "21.975",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 147,
+      "player_id": "30926",
+      "player_name": "Chris Kirk",
+      "country": "United States",
+      "avg": "72.395",
+      "total_strokes": "1,208",
+      "total_adjustment": "22.721",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 148,
+      "player_id": "51003",
+      "player_name": "Marco Penge",
+      "country": "England",
+      "avg": "72.466",
+      "total_strokes": "852",
+      "total_adjustment": "17.595",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 149,
+      "player_id": "49228",
+      "player_name": "Keita Nakajima",
+      "country": "Japan",
+      "avg": "72.502",
+      "total_strokes": "997",
+      "total_adjustment": "18.026",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 150,
+      "player_id": "48887",
+      "player_name": "Matt Wallace",
+      "country": "England",
+      "avg": "72.542",
+      "total_strokes": "781",
+      "total_adjustment": "16.962",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 151,
+      "player_id": "27644",
+      "player_name": "Brian Harman",
+      "country": "United States",
+      "avg": "72.548",
+      "total_strokes": "1,494",
+      "total_adjustment": "29.509",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 152,
+      "player_id": "27649",
+      "player_name": "Brandt Snedeker",
+      "country": "United States",
+      "avg": "72.663",
+      "total_strokes": "642",
+      "total_adjustment": "11.964",
+      "total_rounds": "9"
+    },
+    {
+      "rank": 153,
+      "player_id": "40162",
+      "player_name": "Justin Lower",
+      "country": "United States",
+      "avg": "72.699",
+      "total_strokes": "784",
+      "total_adjustment": "15.687",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 154,
+      "player_id": "55851",
+      "player_name": "Pontus Nyholm",
+      "country": "Sweden",
+      "avg": "72.706",
+      "total_strokes": "1,216",
+      "total_adjustment": "20.002",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 155,
+      "player_id": "25900",
+      "player_name": "Lucas Glover",
+      "country": "United States",
+      "avg": "72.725",
+      "total_strokes": "715",
+      "total_adjustment": "12.253",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 156,
+      "player_id": "56781",
+      "player_name": "Isaiah Salinda",
+      "country": "United States",
+      "avg": "72.732",
+      "total_strokes": "1,071",
+      "total_adjustment": "19.973",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 157,
+      "player_id": "63343",
+      "player_name": "Aldrich Potgieter",
+      "country": "South Africa",
+      "avg": "72.766",
+      "total_strokes": "1,210",
+      "total_adjustment": "27.023",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 158,
+      "player_id": "40006",
+      "player_name": "Erik van Rooyen",
+      "country": "South Africa",
+      "avg": "72.818",
+      "total_strokes": "932",
+      "total_adjustment": "14.632",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 159,
+      "player_id": "45242",
+      "player_name": "Kevin Yu",
+      "country": "Chinese Taipei",
+      "avg": "72.873",
+      "total_strokes": "924",
+      "total_adjustment": "23.353",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 160,
+      "player_id": "60067",
+      "player_name": "Joe Highsmith",
+      "country": "United States",
+      "avg": "72.900",
+      "total_strokes": "1,500",
+      "total_adjustment": "30.903",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 161,
+      "player_id": "36529",
+      "player_name": "S.T. Lee",
+      "country": "Republic of Korea",
+      "avg": "72.971",
+      "total_strokes": "786",
+      "total_adjustment": "16.679",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 162,
+      "player_id": "27770",
+      "player_name": "Camilo Villegas",
+      "country": "Colombia",
+      "avg": "73.022",
+      "total_strokes": "787",
+      "total_adjustment": "16.244",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 163,
+      "player_id": "59866",
+      "player_name": "Nick Dunlap",
+      "country": "United States",
+      "avg": "73.043",
+      "total_strokes": "721",
+      "total_adjustment": "9.429",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 164,
+      "player_id": "54421",
+      "player_name": "Garrick Higgo",
+      "country": "South Africa",
+      "avg": "73.098",
+      "total_strokes": "1,006",
+      "total_adjustment": "17.375",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 165,
+      "player_id": "63807",
+      "player_name": "Neal Shipley",
+      "country": "United States",
+      "avg": "73.129",
+      "total_strokes": "1,081",
+      "total_adjustment": "15.934",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 166,
+      "player_id": "54422",
+      "player_name": "Christo Lamprecht",
+      "country": "South Africa",
+      "avg": "73.161",
+      "total_strokes": "1,223",
+      "total_adjustment": "20.735",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 167,
+      "player_id": "47393",
+      "player_name": "Jeffrey Kang",
+      "country": "United States",
+      "avg": "73.306",
+      "total_strokes": "939",
+      "total_adjustment": "13.975",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 168,
+      "player_id": "54576",
+      "player_name": "Patrick Fishburn",
+      "country": "United States",
+      "avg": "73.326",
+      "total_strokes": "790",
+      "total_adjustment": "16.588",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 169,
+      "player_id": "37076",
+      "player_name": "Marcelo Rozo",
+      "country": "Colombia",
+      "avg": "73.396",
+      "total_strokes": "1,229",
+      "total_adjustment": "18.727",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 170,
+      "player_id": "60019",
+      "player_name": "Jackson Suber",
+      "country": "United States",
+      "avg": "73.403",
+      "total_strokes": "936",
+      "total_adjustment": "18.238",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 171,
+      "player_id": "46443",
+      "player_name": "Brian Campbell",
+      "country": "United States",
+      "avg": "73.470",
+      "total_strokes": "1,225",
+      "total_adjustment": "23.988",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 172,
+      "player_id": "47347",
+      "player_name": "Adam Schenk",
+      "country": "United States",
+      "avg": "73.589",
+      "total_strokes": "1,368",
+      "total_adjustment": "30.199",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 173,
+      "player_id": "12716",
+      "player_name": "Charley Hoffman",
+      "country": "United States",
+      "avg": "73.617",
+      "total_strokes": "797",
+      "total_adjustment": "12.791",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 174,
+      "player_id": "49590",
+      "player_name": "Frankie Capan III",
+      "country": "United States",
+      "avg": "73.749",
+      "total_strokes": "795",
+      "total_adjustment": "16.244",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 175,
+      "player_id": "27064",
+      "player_name": "Jhonattan Vegas",
+      "country": "Venezuela",
+      "avg": "73.854",
+      "total_strokes": "1,227",
+      "total_adjustment": "28.519",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 176,
+      "player_id": "45157",
+      "player_name": "Cam Davis",
+      "country": "Australia",
+      "avg": "74.088",
+      "total_strokes": "1,094",
+      "total_adjustment": "17.325",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 177,
+      "player_id": "38991",
+      "player_name": "Alejandro Tosti",
+      "country": "Argentina",
+      "avg": "74.998",
+      "total_strokes": "961",
+      "total_adjustment": "13.975",
+      "total_rounds": "13"
+    }
+  ]
+}

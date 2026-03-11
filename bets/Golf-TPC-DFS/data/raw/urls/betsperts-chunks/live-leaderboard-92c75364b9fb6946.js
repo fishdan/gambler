@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[2881],{59947:function(n,u,e){(window.__NEXT_P=window.__NEXT_P||[]).push(["/live-leaderboard",function(){return e(32413)}])},32413:function(n,u,e){"use strict";e.r(u),e.d(u,{default:function(){return t.default}});var t=e(67219)}},function(n){n.O(0,[6694,7219,2888,9774,179],function(){return n(n.s=59947)}),_N_E=n.O()}]);

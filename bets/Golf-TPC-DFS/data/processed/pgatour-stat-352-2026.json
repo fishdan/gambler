@@ -1,0 +1,2159 @@
+{
+  "source_url": "https://www.pgatour.com/stats/detail/352",
+  "stat_id": "352",
+  "stat_title": "Birdie or Better Percentage",
+  "season": "2026",
+  "year": 2026,
+  "last_processed": "Through the Arnold Palmer Invitational presented by Mastercard, Mar 8",
+  "stat_headers": [
+    "%",
+    "Total Birdies",
+    "Total Holes",
+    "GIR Rank"
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "player_id": "46046",
+      "player_name": "Scottie Scheffler",
+      "country": "United States",
+      "stats": {
+        "%": "32.22%",
+        "Total Birdies": "116",
+        "Total Holes": "360",
+        "GIR Rank": "10"
+      }
+    },
+    {
+      "rank": 2,
+      "player_id": "28237",
+      "player_name": "Rory McIlroy",
+      "country": "Northern Ireland",
+      "stats": {
+        "%": "31.11%",
+        "Total Birdies": "56",
+        "Total Holes": "180",
+        "GIR Rank": "27"
+      }
+    },
+    {
+      "rank": 3,
+      "player_id": "60004",
+      "player_name": "Jacob Bridgeman",
+      "country": "United States",
+      "stats": {
+        "%": "29.40%",
+        "Total Birdies": "127",
+        "Total Holes": "432",
+        "GIR Rank": "40"
+      }
+    },
+    {
+      "rank": 4,
+      "player_id": "52955",
+      "player_name": "Ludvig Åberg",
+      "country": "Sweden",
+      "stats": {
+        "%": "28.82%",
+        "Total Birdies": "83",
+        "Total Holes": "288",
+        "GIR Rank": "36"
+      }
+    },
+    {
+      "rank": 5,
+      "player_id": "59836",
+      "player_name": "Pierceson Coody",
+      "country": "United States",
+      "stats": {
+        "%": "28.63%",
+        "Total Birdies": "134",
+        "Total Holes": "468",
+        "GIR Rank": "9"
+      }
+    },
+    {
+      "rank": 6,
+      "player_id": "59440",
+      "player_name": "Ricky Castillo",
+      "country": "United States",
+      "stats": {
+        "%": "28.61%",
+        "Total Birdies": "103",
+        "Total Holes": "360",
+        "GIR Rank": "63"
+      }
+    },
+    {
+      "rank": 7,
+      "player_id": "66417",
+      "player_name": "Blades Brown",
+      "country": "United States",
+      "stats": {
+        "%": "28.33%",
+        "Total Birdies": "51",
+        "Total Holes": "180",
+        "GIR Rank": "15"
+      }
+    },
+    {
+      "rank": 7,
+      "player_id": "37378",
+      "player_name": "Min Woo Lee",
+      "country": "Australia",
+      "stats": {
+        "%": "28.33%",
+        "Total Birdies": "102",
+        "Total Holes": "360",
+        "GIR Rank": "67"
+      }
+    },
+    {
+      "rank": 9,
+      "player_id": "56630",
+      "player_name": "Akshay Bhatia",
+      "country": "United States",
+      "stats": {
+        "%": "28.31%",
+        "Total Birdies": "107",
+        "Total Holes": "378",
+        "GIR Rank": "72"
+      }
+    },
+    {
+      "rank": 10,
+      "player_id": "36326",
+      "player_name": "David Lipsky",
+      "country": "United States",
+      "stats": {
+        "%": "27.78%",
+        "Total Birdies": "70",
+        "Total Holes": "252",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 11,
+      "player_id": "47420",
+      "player_name": "Jake Knapp",
+      "country": "United States",
+      "stats": {
+        "%": "27.50%",
+        "Total Birdies": "99",
+        "Total Holes": "360",
+        "GIR Rank": "67"
+      }
+    },
+    {
+      "rank": 12,
+      "player_id": "50525",
+      "player_name": "Collin Morikawa",
+      "country": "United States",
+      "stats": {
+        "%": "27.47%",
+        "Total Birdies": "89",
+        "Total Holes": "324",
+        "GIR Rank": "30"
+      }
+    },
+    {
+      "rank": 13,
+      "player_id": "37455",
+      "player_name": "Si Woo Kim",
+      "country": "Republic of Korea",
+      "stats": {
+        "%": "27.38%",
+        "Total Birdies": "138",
+        "Total Holes": "504",
+        "GIR Rank": "25"
+      }
+    },
+    {
+      "rank": 13,
+      "player_id": "33204",
+      "player_name": "Shane Lowry",
+      "country": "Ireland",
+      "stats": {
+        "%": "27.38%",
+        "Total Birdies": "69",
+        "Total Holes": "252",
+        "GIR Rank": "77"
+      }
+    },
+    {
+      "rank": 15,
+      "player_id": "51766",
+      "player_name": "Wyndham Clark",
+      "country": "United States",
+      "stats": {
+        "%": "26.94%",
+        "Total Birdies": "97",
+        "Total Holes": "360",
+        "GIR Rank": "89"
+      }
+    },
+    {
+      "rank": 15,
+      "player_id": "51977",
+      "player_name": "Max Greyserman",
+      "country": "United States",
+      "stats": {
+        "%": "26.94%",
+        "Total Birdies": "97",
+        "Total Holes": "360",
+        "GIR Rank": "112"
+      }
+    },
+    {
+      "rank": 17,
+      "player_id": "34099",
+      "player_name": "Harris English",
+      "country": "United States",
+      "stats": {
+        "%": "26.85%",
+        "Total Birdies": "116",
+        "Total Holes": "432",
+        "GIR Rank": "67"
+      }
+    },
+    {
+      "rank": 18,
+      "player_id": "51600",
+      "player_name": "Jimmy Stanger",
+      "country": "United States",
+      "stats": {
+        "%": "26.77%",
+        "Total Birdies": "53",
+        "Total Holes": "198",
+        "GIR Rank": "64"
+      }
+    },
+    {
+      "rank": 19,
+      "player_id": "40098",
+      "player_name": "Matt Fitzpatrick",
+      "country": "England",
+      "stats": {
+        "%": "26.67%",
+        "Total Birdies": "96",
+        "Total Holes": "360",
+        "GIR Rank": "15"
+      }
+    },
+    {
+      "rank": 20,
+      "player_id": "34098",
+      "player_name": "Russell Henley",
+      "country": "United States",
+      "stats": {
+        "%": "26.54%",
+        "Total Birdies": "86",
+        "Total Holes": "324",
+        "GIR Rank": "99"
+      }
+    },
+    {
+      "rank": 21,
+      "player_id": "59018",
+      "player_name": "Ryan Gerard",
+      "country": "United States",
+      "stats": {
+        "%": "26.28%",
+        "Total Birdies": "123",
+        "Total Holes": "468",
+        "GIR Rank": "28"
+      }
+    },
+    {
+      "rank": 22,
+      "player_id": "57975",
+      "player_name": "Harry Hall",
+      "country": "England",
+      "stats": {
+        "%": "26.11%",
+        "Total Birdies": "94",
+        "Total Holes": "360",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 22,
+      "player_id": "52215",
+      "player_name": "Robert MacIntyre",
+      "country": "Scotland",
+      "stats": {
+        "%": "26.11%",
+        "Total Birdies": "94",
+        "Total Holes": "360",
+        "GIR Rank": "130"
+      }
+    },
+    {
+      "rank": 24,
+      "player_id": "51287",
+      "player_name": "Ryo Hisatsune",
+      "country": "Japan",
+      "stats": {
+        "%": "26.07%",
+        "Total Birdies": "122",
+        "Total Holes": "468",
+        "GIR Rank": "22"
+      }
+    },
+    {
+      "rank": 25,
+      "player_id": "50095",
+      "player_name": "Austin Smotherman",
+      "country": "United States",
+      "stats": {
+        "%": "26.04%",
+        "Total Birdies": "75",
+        "Total Holes": "288",
+        "GIR Rank": "40"
+      }
+    },
+    {
+      "rank": 26,
+      "player_id": "47995",
+      "player_name": "Davis Riley",
+      "country": "United States",
+      "stats": {
+        "%": "25.93%",
+        "Total Birdies": "84",
+        "Total Holes": "324",
+        "GIR Rank": "147"
+      }
+    },
+    {
+      "rank": 26,
+      "player_id": "22405",
+      "player_name": "Justin Rose",
+      "country": "England",
+      "stats": {
+        "%": "25.93%",
+        "Total Birdies": "70",
+        "Total Holes": "270",
+        "GIR Rank": "6"
+      }
+    },
+    {
+      "rank": 28,
+      "player_id": "32102",
+      "player_name": "Rickie Fowler",
+      "country": "United States",
+      "stats": {
+        "%": "25.83%",
+        "Total Birdies": "93",
+        "Total Holes": "360",
+        "GIR Rank": "34"
+      }
+    },
+    {
+      "rank": 28,
+      "player_id": "57366",
+      "player_name": "Cameron Young",
+      "country": "United States",
+      "stats": {
+        "%": "25.83%",
+        "Total Birdies": "93",
+        "Total Holes": "360",
+        "GIR Rank": "55"
+      }
+    },
+    {
+      "rank": 30,
+      "player_id": "59095",
+      "player_name": "Chris Gotterup",
+      "country": "United States",
+      "stats": {
+        "%": "25.76%",
+        "Total Birdies": "102",
+        "Total Holes": "396",
+        "GIR Rank": "59"
+      }
+    },
+    {
+      "rank": 31,
+      "player_id": "49960",
+      "player_name": "Sepp Straka",
+      "country": "Austria",
+      "stats": {
+        "%": "25.73%",
+        "Total Birdies": "88",
+        "Total Holes": "342",
+        "GIR Rank": "81"
+      }
+    },
+    {
+      "rank": 32,
+      "player_id": "29936",
+      "player_name": "Ryan Fox",
+      "country": "New Zealand",
+      "stats": {
+        "%": "25.69%",
+        "Total Birdies": "74",
+        "Total Holes": "288",
+        "GIR Rank": "132"
+      }
+    },
+    {
+      "rank": 32,
+      "player_id": "23108",
+      "player_name": "Matt Kuchar",
+      "country": "United States",
+      "stats": {
+        "%": "25.69%",
+        "Total Birdies": "37",
+        "Total Holes": "144",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 34,
+      "player_id": "52686",
+      "player_name": "Rasmus Højgaard",
+      "country": "Denmark",
+      "stats": {
+        "%": "25.62%",
+        "Total Birdies": "83",
+        "Total Holes": "324",
+        "GIR Rank": "38"
+      }
+    },
+    {
+      "rank": 35,
+      "player_id": "60386",
+      "player_name": "Sudarshan Yellamaraju",
+      "country": "Canada",
+      "stats": {
+        "%": "25.60%",
+        "Total Birdies": "106",
+        "Total Holes": "414",
+        "GIR Rank": "48"
+      }
+    },
+    {
+      "rank": 36,
+      "player_id": "36799",
+      "player_name": "Stephan Jaeger",
+      "country": "Germany",
+      "stats": {
+        "%": "25.49%",
+        "Total Birdies": "78",
+        "Total Holes": "306",
+        "GIR Rank": "66"
+      }
+    },
+    {
+      "rank": 37,
+      "player_id": "30911",
+      "player_name": "Tommy Fleetwood",
+      "country": "England",
+      "stats": {
+        "%": "25.46%",
+        "Total Birdies": "55",
+        "Total Holes": "216",
+        "GIR Rank": "150"
+      }
+    },
+    {
+      "rank": 38,
+      "player_id": "35310",
+      "player_name": "Lanto Griffin",
+      "country": "United States",
+      "stats": {
+        "%": "25.31%",
+        "Total Birdies": "41",
+        "Total Holes": "162",
+        "GIR Rank": "137"
+      }
+    },
+    {
+      "rank": 39,
+      "player_id": "24502",
+      "player_name": "Adam Scott",
+      "country": "Australia",
+      "stats": {
+        "%": "25.28%",
+        "Total Birdies": "91",
+        "Total Holes": "360",
+        "GIR Rank": "58"
+      }
+    },
+    {
+      "rank": 40,
+      "player_id": "35532",
+      "player_name": "Tom Hoge",
+      "country": "United States",
+      "stats": {
+        "%": "25.25%",
+        "Total Birdies": "100",
+        "Total Holes": "396",
+        "GIR Rank": "149"
+      }
+    },
+    {
+      "rank": 40,
+      "player_id": "46442",
+      "player_name": "Maverick McNealy",
+      "country": "United States",
+      "stats": {
+        "%": "25.25%",
+        "Total Birdies": "100",
+        "Total Holes": "396",
+        "GIR Rank": "91"
+      }
+    },
+    {
+      "rank": 42,
+      "player_id": "51997",
+      "player_name": "Andrew Novak",
+      "country": "United States",
+      "stats": {
+        "%": "25.13%",
+        "Total Birdies": "95",
+        "Total Holes": "378",
+        "GIR Rank": "135"
+      }
+    },
+    {
+      "rank": 42,
+      "player_id": "40250",
+      "player_name": "Taylor Pendrith",
+      "country": "Canada",
+      "stats": {
+        "%": "25.13%",
+        "Total Birdies": "95",
+        "Total Holes": "378",
+        "GIR Rank": "45"
+      }
+    },
+    {
+      "rank": 44,
+      "player_id": "35450",
+      "player_name": "Patrick Cantlay",
+      "country": "United States",
+      "stats": {
+        "%": "25.00%",
+        "Total Birdies": "72",
+        "Total Holes": "288",
+        "GIR Rank": "10"
+      }
+    },
+    {
+      "rank": 44,
+      "player_id": "36699",
+      "player_name": "Patrick Rodgers",
+      "country": "United States",
+      "stats": {
+        "%": "25.00%",
+        "Total Birdies": "126",
+        "Total Holes": "504",
+        "GIR Rank": "67"
+      }
+    },
+    {
+      "rank": 46,
+      "player_id": "29725",
+      "player_name": "Tony Finau",
+      "country": "United States",
+      "stats": {
+        "%": "24.85%",
+        "Total Birdies": "85",
+        "Total Holes": "342",
+        "GIR Rank": "126"
+      }
+    },
+    {
+      "rank": 47,
+      "player_id": "39335",
+      "player_name": "Kevin Roy",
+      "country": "United States",
+      "stats": {
+        "%": "24.84%",
+        "Total Birdies": "76",
+        "Total Holes": "306",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 48,
+      "player_id": "59141",
+      "player_name": "Matt McCarty",
+      "country": "United States",
+      "stats": {
+        "%": "24.79%",
+        "Total Birdies": "116",
+        "Total Holes": "468",
+        "GIR Rank": "125"
+      }
+    },
+    {
+      "rank": 49,
+      "player_id": "39546",
+      "player_name": "Keith Mitchell",
+      "country": "United States",
+      "stats": {
+        "%": "24.60%",
+        "Total Birdies": "124",
+        "Total Holes": "504",
+        "GIR Rank": "25"
+      }
+    },
+    {
+      "rank": 50,
+      "player_id": "37338",
+      "player_name": "Zecheng Dou",
+      "country": "People’s Rep of China",
+      "stats": {
+        "%": "24.54%",
+        "Total Birdies": "106",
+        "Total Holes": "432",
+        "GIR Rank": "65"
+      }
+    },
+    {
+      "rank": 51,
+      "player_id": "27349",
+      "player_name": "Alex Noren",
+      "country": "Sweden",
+      "stats": {
+        "%": "24.51%",
+        "Total Birdies": "75",
+        "Total Holes": "306",
+        "GIR Rank": "93"
+      }
+    },
+    {
+      "rank": 52,
+      "player_id": "51634",
+      "player_name": "Sahith Theegala",
+      "country": "United States",
+      "stats": {
+        "%": "24.40%",
+        "Total Birdies": "123",
+        "Total Holes": "504",
+        "GIR Rank": "77"
+      }
+    },
+    {
+      "rank": 53,
+      "player_id": "65256",
+      "player_name": "David Ford",
+      "country": "United States",
+      "stats": {
+        "%": "24.38%",
+        "Total Birdies": "79",
+        "Total Holes": "324",
+        "GIR Rank": "13"
+      }
+    },
+    {
+      "rank": 54,
+      "player_id": "61522",
+      "player_name": "Michael Brennan",
+      "country": "United States",
+      "stats": {
+        "%": "24.27%",
+        "Total Birdies": "83",
+        "Total Holes": "342",
+        "GIR Rank": "73"
+      }
+    },
+    {
+      "rank": 55,
+      "player_id": "48153",
+      "player_name": "Matthieu Pavon",
+      "country": "France",
+      "stats": {
+        "%": "24.24%",
+        "Total Birdies": "96",
+        "Total Holes": "396",
+        "GIR Rank": "115"
+      }
+    },
+    {
+      "rank": 56,
+      "player_id": "47504",
+      "player_name": "Sam Burns",
+      "country": "United States",
+      "stats": {
+        "%": "24.21%",
+        "Total Birdies": "61",
+        "Total Holes": "252",
+        "GIR Rank": "87"
+      }
+    },
+    {
+      "rank": 57,
+      "player_id": "40026",
+      "player_name": "Daniel Berger",
+      "country": "United States",
+      "stats": {
+        "%": "24.15%",
+        "Total Birdies": "113",
+        "Total Holes": "468",
+        "GIR Rank": "5"
+      }
+    },
+    {
+      "rank": 57,
+      "player_id": "55893",
+      "player_name": "Sam Stevens",
+      "country": "United States",
+      "stats": {
+        "%": "24.15%",
+        "Total Birdies": "113",
+        "Total Holes": "468",
+        "GIR Rank": "43"
+      }
+    },
+    {
+      "rank": 59,
+      "player_id": "63454",
+      "player_name": "Johnny Keefer",
+      "country": "United States",
+      "stats": {
+        "%": "24.07%",
+        "Total Birdies": "78",
+        "Total Holes": "324",
+        "GIR Rank": "1"
+      }
+    },
+    {
+      "rank": 59,
+      "player_id": "28252",
+      "player_name": "Seamus Power",
+      "country": "Ireland",
+      "stats": {
+        "%": "24.07%",
+        "Total Birdies": "78",
+        "Total Holes": "324",
+        "GIR Rank": "84"
+      }
+    },
+    {
+      "rank": 59,
+      "player_id": "46464",
+      "player_name": "Jordan Smith",
+      "country": "England",
+      "stats": {
+        "%": "24.07%",
+        "Total Birdies": "78",
+        "Total Holes": "324",
+        "GIR Rank": "6"
+      }
+    },
+    {
+      "rank": 59,
+      "player_id": "52513",
+      "player_name": "Carson Young",
+      "country": "United States",
+      "stats": {
+        "%": "24.07%",
+        "Total Birdies": "52",
+        "Total Holes": "216",
+        "GIR Rank": "105"
+      }
+    },
+    {
+      "rank": 63,
+      "player_id": "54591",
+      "player_name": "Ben Griffin",
+      "country": "United States",
+      "stats": {
+        "%": "23.99%",
+        "Total Birdies": "95",
+        "Total Holes": "396",
+        "GIR Rank": "50"
+      }
+    },
+    {
+      "rank": 63,
+      "player_id": "46340",
+      "player_name": "Alex Smalley",
+      "country": "United States",
+      "stats": {
+        "%": "23.99%",
+        "Total Birdies": "95",
+        "Total Holes": "396",
+        "GIR Rank": "23"
+      }
+    },
+    {
+      "rank": 65,
+      "player_id": "28089",
+      "player_name": "Jason Day",
+      "country": "Australia",
+      "stats": {
+        "%": "23.96%",
+        "Total Birdies": "69",
+        "Total Holes": "288",
+        "GIR Rank": "46"
+      }
+    },
+    {
+      "rank": 66,
+      "player_id": "32839",
+      "player_name": "Hideki Matsuyama",
+      "country": "Japan",
+      "stats": {
+        "%": "23.84%",
+        "Total Birdies": "103",
+        "Total Holes": "432",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 67,
+      "player_id": "51349",
+      "player_name": "Nico Echavarria",
+      "country": "Colombia",
+      "stats": {
+        "%": "23.81%",
+        "Total Birdies": "90",
+        "Total Holes": "378",
+        "GIR Rank": "57"
+      }
+    },
+    {
+      "rank": 68,
+      "player_id": "45522",
+      "player_name": "Christiaan Bezuidenhout",
+      "country": "South Africa",
+      "stats": {
+        "%": "23.77%",
+        "Total Birdies": "77",
+        "Total Holes": "324",
+        "GIR Rank": "35"
+      }
+    },
+    {
+      "rank": 69,
+      "player_id": "54607",
+      "player_name": "Danny Walker",
+      "country": "United States",
+      "stats": {
+        "%": "23.68%",
+        "Total Birdies": "81",
+        "Total Holes": "342",
+        "GIR Rank": "163"
+      }
+    },
+    {
+      "rank": 70,
+      "player_id": "52453",
+      "player_name": "Nicolai Højgaard",
+      "country": "Denmark",
+      "stats": {
+        "%": "23.61%",
+        "Total Birdies": "68",
+        "Total Holes": "288",
+        "GIR Rank": "53"
+      }
+    },
+    {
+      "rank": 70,
+      "player_id": "49771",
+      "player_name": "J.T. Poston",
+      "country": "United States",
+      "stats": {
+        "%": "23.61%",
+        "Total Birdies": "68",
+        "Total Holes": "288",
+        "GIR Rank": "53"
+      }
+    },
+    {
+      "rank": 70,
+      "player_id": "34256",
+      "player_name": "Andrew Putnam",
+      "country": "United States",
+      "stats": {
+        "%": "23.61%",
+        "Total Birdies": "51",
+        "Total Holes": "216",
+        "GIR Rank": "105"
+      }
+    },
+    {
+      "rank": 70,
+      "player_id": "37275",
+      "player_name": "Sam Ryder",
+      "country": "United States",
+      "stats": {
+        "%": "23.61%",
+        "Total Birdies": "51",
+        "Total Holes": "216",
+        "GIR Rank": "142"
+      }
+    },
+    {
+      "rank": 74,
+      "player_id": "40006",
+      "player_name": "Erik van Rooyen",
+      "country": "South Africa",
+      "stats": {
+        "%": "23.50%",
+        "Total Birdies": "55",
+        "Total Holes": "234",
+        "GIR Rank": "173"
+      }
+    },
+    {
+      "rank": 75,
+      "player_id": "48081",
+      "player_name": "Xander Schauffele",
+      "country": "United States",
+      "stats": {
+        "%": "23.46%",
+        "Total Birdies": "76",
+        "Total Holes": "324",
+        "GIR Rank": "109"
+      }
+    },
+    {
+      "rank": 75,
+      "player_id": "34046",
+      "player_name": "Jordan Spieth",
+      "country": "United States",
+      "stats": {
+        "%": "23.46%",
+        "Total Birdies": "76",
+        "Total Holes": "324",
+        "GIR Rank": "119"
+      }
+    },
+    {
+      "rank": 77,
+      "player_id": "40115",
+      "player_name": "Adam Svensson",
+      "country": "Canada",
+      "stats": {
+        "%": "23.33%",
+        "Total Birdies": "63",
+        "Total Holes": "270",
+        "GIR Rank": "108"
+      }
+    },
+    {
+      "rank": 78,
+      "player_id": "39975",
+      "player_name": "Michael Kim",
+      "country": "United States",
+      "stats": {
+        "%": "23.28%",
+        "Total Birdies": "88",
+        "Total Holes": "378",
+        "GIR Rank": "141"
+      }
+    },
+    {
+      "rank": 79,
+      "player_id": "57586",
+      "player_name": "Jesper Svensson",
+      "country": "Sweden",
+      "stats": {
+        "%": "23.23%",
+        "Total Birdies": "46",
+        "Total Holes": "198",
+        "GIR Rank": "17"
+      }
+    },
+    {
+      "rank": 80,
+      "player_id": "57259",
+      "player_name": "Dan Brown",
+      "country": "England",
+      "stats": {
+        "%": "23.20%",
+        "Total Birdies": "71",
+        "Total Holes": "306",
+        "GIR Rank": "88"
+      }
+    },
+    {
+      "rank": 81,
+      "player_id": "39977",
+      "player_name": "Max Homa",
+      "country": "United States",
+      "stats": {
+        "%": "23.15%",
+        "Total Birdies": "75",
+        "Total Holes": "324",
+        "GIR Rank": "99"
+      }
+    },
+    {
+      "rank": 81,
+      "player_id": "59143",
+      "player_name": "Mac Meissner",
+      "country": "United States",
+      "stats": {
+        "%": "23.15%",
+        "Total Birdies": "75",
+        "Total Holes": "324",
+        "GIR Rank": "24"
+      }
+    },
+    {
+      "rank": 83,
+      "player_id": "57362",
+      "player_name": "Austin Eckroat",
+      "country": "United States",
+      "stats": {
+        "%": "23.10%",
+        "Total Birdies": "79",
+        "Total Holes": "342",
+        "GIR Rank": "95"
+      }
+    },
+    {
+      "rank": 84,
+      "player_id": "27214",
+      "player_name": "Kevin Streelman",
+      "country": "United States",
+      "stats": {
+        "%": "23.08%",
+        "Total Birdies": "54",
+        "Total Holes": "234",
+        "GIR Rank": "52"
+      }
+    },
+    {
+      "rank": 85,
+      "player_id": "33141",
+      "player_name": "Keegan Bradley",
+      "country": "United States",
+      "stats": {
+        "%": "23.02%",
+        "Total Birdies": "58",
+        "Total Holes": "252",
+        "GIR Rank": "148"
+      }
+    },
+    {
+      "rank": 85,
+      "player_id": "34021",
+      "player_name": "Bud Cauley",
+      "country": "United States",
+      "stats": {
+        "%": "23.02%",
+        "Total Birdies": "87",
+        "Total Holes": "378",
+        "GIR Rank": "85"
+      }
+    },
+    {
+      "rank": 87,
+      "player_id": "50286",
+      "player_name": "A.J. Ewart",
+      "country": "Canada",
+      "stats": {
+        "%": "22.98%",
+        "Total Birdies": "91",
+        "Total Holes": "396",
+        "GIR Rank": "17"
+      }
+    },
+    {
+      "rank": null,
+      "player_id": null,
+      "player_name": null,
+      "country": null,
+      "stats": {}
+    },
+    {
+      "rank": 88,
+      "player_id": "28723",
+      "player_name": "John Parry",
+      "country": "England",
+      "stats": {
+        "%": "22.92%",
+        "Total Birdies": "99",
+        "Total Holes": "432",
+        "GIR Rank": "2"
+      }
+    },
+    {
+      "rank": 89,
+      "player_id": "52375",
+      "player_name": "Doug Ghim",
+      "country": "United States",
+      "stats": {
+        "%": "22.88%",
+        "Total Birdies": "70",
+        "Total Holes": "306",
+        "GIR Rank": "60"
+      }
+    },
+    {
+      "rank": 90,
+      "player_id": "52666",
+      "player_name": "Sami Valimaki",
+      "country": "Finland",
+      "stats": {
+        "%": "22.81%",
+        "Total Birdies": "78",
+        "Total Holes": "342",
+        "GIR Rank": "102"
+      }
+    },
+    {
+      "rank": 91,
+      "player_id": "48001",
+      "player_name": "Zach Bauchou",
+      "country": "United States",
+      "stats": {
+        "%": "22.69%",
+        "Total Birdies": "98",
+        "Total Holes": "432",
+        "GIR Rank": "61"
+      }
+    },
+    {
+      "rank": 92,
+      "player_id": "54628",
+      "player_name": "Lee Hodges",
+      "country": "United States",
+      "stats": {
+        "%": "22.65%",
+        "Total Birdies": "53",
+        "Total Holes": "234",
+        "GIR Rank": "30"
+      }
+    },
+    {
+      "rank": 92,
+      "player_id": "45242",
+      "player_name": "Kevin Yu",
+      "country": "Chinese Taipei",
+      "stats": {
+        "%": "22.65%",
+        "Total Birdies": "53",
+        "Total Holes": "234",
+        "GIR Rank": "74"
+      }
+    },
+    {
+      "rank": 94,
+      "player_id": "46717",
+      "player_name": "Viktor Hovland",
+      "country": "Norway",
+      "stats": {
+        "%": "22.57%",
+        "Total Birdies": "65",
+        "Total Holes": "288",
+        "GIR Rank": "132"
+      }
+    },
+    {
+      "rank": 94,
+      "player_id": "52689",
+      "player_name": "Rasmus Neergaard-Petersen",
+      "country": "Denmark",
+      "stats": {
+        "%": "22.57%",
+        "Total Birdies": "65",
+        "Total Holes": "288",
+        "GIR Rank": "96"
+      }
+    },
+    {
+      "rank": 96,
+      "player_id": "30926",
+      "player_name": "Chris Kirk",
+      "country": "United States",
+      "stats": {
+        "%": "22.55%",
+        "Total Birdies": "69",
+        "Total Holes": "306",
+        "GIR Rank": "44"
+      }
+    },
+    {
+      "rank": 96,
+      "player_id": "63343",
+      "player_name": "Aldrich Potgieter",
+      "country": "South Africa",
+      "stats": {
+        "%": "22.55%",
+        "Total Birdies": "69",
+        "Total Holes": "306",
+        "GIR Rank": "97"
+      }
+    },
+    {
+      "rank": 98,
+      "player_id": "47591",
+      "player_name": "Eric Cole",
+      "country": "United States",
+      "stats": {
+        "%": "22.53%",
+        "Total Birdies": "73",
+        "Total Holes": "324",
+        "GIR Rank": "157"
+      }
+    },
+    {
+      "rank": 98,
+      "player_id": "57900",
+      "player_name": "Chandler Phillips",
+      "country": "United States",
+      "stats": {
+        "%": "22.53%",
+        "Total Birdies": "73",
+        "Total Holes": "324",
+        "GIR Rank": "165"
+      }
+    },
+    {
+      "rank": 98,
+      "player_id": "54783",
+      "player_name": "Dylan Wu",
+      "country": "United States",
+      "stats": {
+        "%": "22.53%",
+        "Total Birdies": "73",
+        "Total Holes": "324",
+        "GIR Rank": "13"
+      }
+    },
+    {
+      "rank": 101,
+      "player_id": "50497",
+      "player_name": "Adrien Dumont de Chassart",
+      "country": "Belgium",
+      "stats": {
+        "%": "22.50%",
+        "Total Birdies": "81",
+        "Total Holes": "360",
+        "GIR Rank": "112"
+      }
+    },
+    {
+      "rank": 101,
+      "player_id": "35296",
+      "player_name": "Haotong Li",
+      "country": "People’s Rep of China",
+      "stats": {
+        "%": "22.50%",
+        "Total Birdies": "81",
+        "Total Holes": "360",
+        "GIR Rank": "29"
+      }
+    },
+    {
+      "rank": 103,
+      "player_id": "50188",
+      "player_name": "S.H. Kim",
+      "country": "Republic of Korea",
+      "stats": {
+        "%": "22.47%",
+        "Total Birdies": "89",
+        "Total Holes": "396",
+        "GIR Rank": "139"
+      }
+    },
+    {
+      "rank": 104,
+      "player_id": "48117",
+      "player_name": "Kurt Kitayama",
+      "country": "United States",
+      "stats": {
+        "%": "22.46%",
+        "Total Birdies": "93",
+        "Total Holes": "414",
+        "GIR Rank": "20"
+      }
+    },
+    {
+      "rank": 105,
+      "player_id": "51950",
+      "player_name": "Max McGreevy",
+      "country": "United States",
+      "stats": {
+        "%": "22.45%",
+        "Total Birdies": "97",
+        "Total Holes": "432",
+        "GIR Rank": "21"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "40058",
+      "player_name": "Zac Blair",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "32",
+        "Total Holes": "144",
+        "GIR Rank": "67"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "32070",
+      "player_name": "Rafael Campos",
+      "country": "Puerto Rico",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "64",
+        "Total Holes": "288",
+        "GIR Rank": "132"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "66743",
+      "player_name": "Luke Clanton",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "44",
+        "Total Holes": "198",
+        "GIR Rank": "17"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "34076",
+      "player_name": "Joel Dahmen",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "64",
+        "Total Holes": "288",
+        "GIR Rank": "3"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "57123",
+      "player_name": "Steven Fisk",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "60",
+        "Total Holes": "270",
+        "GIR Rank": "103"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "24024",
+      "player_name": "Zach Johnson",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "32",
+        "Total Holes": "144",
+        "GIR Rank": "86"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "34587",
+      "player_name": "Chan Kim",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "44",
+        "Total Holes": "198",
+        "GIR Rank": "30"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "36689",
+      "player_name": "Brooks Koepka",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "40",
+        "Total Holes": "180",
+        "GIR Rank": "37"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "48867",
+      "player_name": "Matti Schmid",
+      "country": "Germany",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "108",
+        "Total Holes": "486",
+        "GIR Rank": "109"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "39327",
+      "player_name": "Ben Silverman",
+      "country": "Canada",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "32",
+        "Total Holes": "144",
+        "GIR Rank": "46"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "39324",
+      "player_name": "J.J. Spaun",
+      "country": "United States",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "56",
+        "Total Holes": "252",
+        "GIR Rank": "107"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "25493",
+      "player_name": "Nick Taylor",
+      "country": "Canada",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "96",
+        "Total Holes": "432",
+        "GIR Rank": "75"
+      }
+    },
+    {
+      "rank": 106,
+      "player_id": "54304",
+      "player_name": "Karl Vilips",
+      "country": "Australia",
+      "stats": {
+        "%": "22.22%",
+        "Total Birdies": "48",
+        "Total Holes": "216",
+        "GIR Rank": "131"
+      }
+    },
+    {
+      "rank": 119,
+      "player_id": "29420",
+      "player_name": "Billy Horschel",
+      "country": "United States",
+      "stats": {
+        "%": "21.99%",
+        "Total Birdies": "95",
+        "Total Holes": "432",
+        "GIR Rank": "118"
+      }
+    },
+    {
+      "rank": 120,
+      "player_id": "47983",
+      "player_name": "Chad Ramey",
+      "country": "United States",
+      "stats": {
+        "%": "21.97%",
+        "Total Birdies": "87",
+        "Total Holes": "396",
+        "GIR Rank": "117"
+      }
+    },
+    {
+      "rank": 121,
+      "player_id": "60067",
+      "player_name": "Joe Highsmith",
+      "country": "United States",
+      "stats": {
+        "%": "21.96%",
+        "Total Birdies": "83",
+        "Total Holes": "378",
+        "GIR Rank": "155"
+      }
+    },
+    {
+      "rank": 121,
+      "player_id": "57364",
+      "player_name": "Michael Thorbjornsen",
+      "country": "United States",
+      "stats": {
+        "%": "21.96%",
+        "Total Birdies": "83",
+        "Total Holes": "378",
+        "GIR Rank": "77"
+      }
+    },
+    {
+      "rank": 123,
+      "player_id": "35506",
+      "player_name": "Mackenzie Hughes",
+      "country": "Canada",
+      "stats": {
+        "%": "21.93%",
+        "Total Birdies": "75",
+        "Total Holes": "342",
+        "GIR Rank": "42"
+      }
+    },
+    {
+      "rank": 124,
+      "player_id": "51894",
+      "player_name": "Vince Whaley",
+      "country": "United States",
+      "stats": {
+        "%": "21.90%",
+        "Total Birdies": "67",
+        "Total Holes": "306",
+        "GIR Rank": "169"
+      }
+    },
+    {
+      "rank": 125,
+      "player_id": "35461",
+      "player_name": "Beau Hossler",
+      "country": "United States",
+      "stats": {
+        "%": "21.85%",
+        "Total Birdies": "59",
+        "Total Holes": "270",
+        "GIR Rank": "94"
+      }
+    },
+    {
+      "rank": 125,
+      "player_id": "32757",
+      "player_name": "Patton Kizzire",
+      "country": "United States",
+      "stats": {
+        "%": "21.85%",
+        "Total Birdies": "59",
+        "Total Holes": "270",
+        "GIR Rank": "161"
+      }
+    },
+    {
+      "rank": 125,
+      "player_id": "34466",
+      "player_name": "Peter Malnati",
+      "country": "United States",
+      "stats": {
+        "%": "21.85%",
+        "Total Birdies": "59",
+        "Total Holes": "270",
+        "GIR Rank": "162"
+      }
+    },
+    {
+      "rank": 128,
+      "player_id": "55182",
+      "player_name": "Tom Kim",
+      "country": "Republic of Korea",
+      "stats": {
+        "%": "21.76%",
+        "Total Birdies": "94",
+        "Total Holes": "432",
+        "GIR Rank": "90"
+      }
+    },
+    {
+      "rank": 128,
+      "player_id": "51003",
+      "player_name": "Marco Penge",
+      "country": "England",
+      "stats": {
+        "%": "21.76%",
+        "Total Birdies": "47",
+        "Total Holes": "216",
+        "GIR Rank": "150"
+      }
+    },
+    {
+      "rank": 130,
+      "player_id": "31646",
+      "player_name": "Emiliano Grillo",
+      "country": "Argentina",
+      "stats": {
+        "%": "21.64%",
+        "Total Birdies": "74",
+        "Total Holes": "342",
+        "GIR Rank": "111"
+      }
+    },
+    {
+      "rank": 130,
+      "player_id": "55573",
+      "player_name": "John VanDerLaan",
+      "country": "United States",
+      "stats": {
+        "%": "21.64%",
+        "Total Birdies": "74",
+        "Total Holes": "342",
+        "GIR Rank": "81"
+      }
+    },
+    {
+      "rank": 132,
+      "player_id": "49947",
+      "player_name": "Taylor Moore",
+      "country": "United States",
+      "stats": {
+        "%": "21.53%",
+        "Total Birdies": "62",
+        "Total Holes": "288",
+        "GIR Rank": "156"
+      }
+    },
+    {
+      "rank": 133,
+      "player_id": "64442",
+      "player_name": "Gordon Sargent",
+      "country": "United States",
+      "stats": {
+        "%": "21.37%",
+        "Total Birdies": "50",
+        "Total Holes": "234",
+        "GIR Rank": "30"
+      }
+    },
+    {
+      "rank": 134,
+      "player_id": "34371",
+      "player_name": "Adrien Saddier",
+      "country": "France",
+      "stats": {
+        "%": "21.30%",
+        "Total Birdies": "69",
+        "Total Holes": "324",
+        "GIR Rank": "99"
+      }
+    },
+    {
+      "rank": 135,
+      "player_id": "40162",
+      "player_name": "Justin Lower",
+      "country": "United States",
+      "stats": {
+        "%": "21.21%",
+        "Total Birdies": "42",
+        "Total Holes": "198",
+        "GIR Rank": "167"
+      }
+    },
+    {
+      "rank": 135,
+      "player_id": "47993",
+      "player_name": "Denny McCarthy",
+      "country": "United States",
+      "stats": {
+        "%": "21.21%",
+        "Total Birdies": "84",
+        "Total Holes": "396",
+        "GIR Rank": "91"
+      }
+    },
+    {
+      "rank": 135,
+      "player_id": "35658",
+      "player_name": "Kris Ventura",
+      "country": "Norway",
+      "stats": {
+        "%": "21.21%",
+        "Total Birdies": "42",
+        "Total Holes": "198",
+        "GIR Rank": "144"
+      }
+    },
+    {
+      "rank": 135,
+      "player_id": "48887",
+      "player_name": "Matt Wallace",
+      "country": "England",
+      "stats": {
+        "%": "21.21%",
+        "Total Birdies": "42",
+        "Total Holes": "198",
+        "GIR Rank": "144"
+      }
+    },
+    {
+      "rank": 139,
+      "player_id": "54788",
+      "player_name": "Chandler Blanchet",
+      "country": "United States",
+      "stats": {
+        "%": "21.11%",
+        "Total Birdies": "57",
+        "Total Holes": "270",
+        "GIR Rank": "49"
+      }
+    },
+    {
+      "rank": 140,
+      "player_id": "49855",
+      "player_name": "Kristoffer Reitan",
+      "country": "Norway",
+      "stats": {
+        "%": "21.03%",
+        "Total Birdies": "53",
+        "Total Holes": "252",
+        "GIR Rank": "77"
+      }
+    },
+    {
+      "rank": 140,
+      "player_id": "31323",
+      "player_name": "Gary Woodland",
+      "country": "United States",
+      "stats": {
+        "%": "21.03%",
+        "Total Birdies": "53",
+        "Total Holes": "252",
+        "GIR Rank": "129"
+      }
+    },
+    {
+      "rank": 142,
+      "player_id": "55851",
+      "player_name": "Pontus Nyholm",
+      "country": "Sweden",
+      "stats": {
+        "%": "20.92%",
+        "Total Birdies": "64",
+        "Total Holes": "306",
+        "GIR Rank": "168"
+      }
+    },
+    {
+      "rank": 143,
+      "player_id": "29535",
+      "player_name": "Brice Garnett",
+      "country": "United States",
+      "stats": {
+        "%": "20.59%",
+        "Total Birdies": "63",
+        "Total Holes": "306",
+        "GIR Rank": "116"
+      }
+    },
+    {
+      "rank": 144,
+      "player_id": "25900",
+      "player_name": "Lucas Glover",
+      "country": "United States",
+      "stats": {
+        "%": "20.56%",
+        "Total Birdies": "37",
+        "Total Holes": "180",
+        "GIR Rank": "158"
+      }
+    },
+    {
+      "rank": 145,
+      "player_id": "60019",
+      "player_name": "Jackson Suber",
+      "country": "United States",
+      "stats": {
+        "%": "20.51%",
+        "Total Birdies": "48",
+        "Total Holes": "234",
+        "GIR Rank": "98"
+      }
+    },
+    {
+      "rank": 146,
+      "player_id": "47917",
+      "player_name": "Takumi Kanaya",
+      "country": "Japan",
+      "stats": {
+        "%": "20.47%",
+        "Total Birdies": "70",
+        "Total Holes": "342",
+        "GIR Rank": "143"
+      }
+    },
+    {
+      "rank": 146,
+      "player_id": "58168",
+      "player_name": "Davis Thompson",
+      "country": "United States",
+      "stats": {
+        "%": "20.47%",
+        "Total Birdies": "70",
+        "Total Holes": "342",
+        "GIR Rank": "8"
+      }
+    },
+    {
+      "rank": 148,
+      "player_id": "63807",
+      "player_name": "Neal Shipley",
+      "country": "United States",
+      "stats": {
+        "%": "20.37%",
+        "Total Birdies": "55",
+        "Total Holes": "270",
+        "GIR Rank": "128"
+      }
+    },
+    {
+      "rank": 149,
+      "player_id": "49228",
+      "player_name": "Keita Nakajima",
+      "country": "Japan",
+      "stats": {
+        "%": "20.24%",
+        "Total Birdies": "51",
+        "Total Holes": "252",
+        "GIR Rank": "51"
+      }
+    },
+    {
+      "rank": 150,
+      "player_id": "47347",
+      "player_name": "Adam Schenk",
+      "country": "United States",
+      "stats": {
+        "%": "20.18%",
+        "Total Birdies": "69",
+        "Total Holes": "342",
+        "GIR Rank": "159"
+      }
+    },
+    {
+      "rank": 151,
+      "player_id": "46414",
+      "player_name": "Aaron Rai",
+      "country": "England",
+      "stats": {
+        "%": "20.14%",
+        "Total Birdies": "58",
+        "Total Holes": "288",
+        "GIR Rank": "10"
+      }
+    },
+    {
+      "rank": 151,
+      "player_id": "29221",
+      "player_name": "Webb Simpson",
+      "country": "United States",
+      "stats": {
+        "%": "20.14%",
+        "Total Birdies": "29",
+        "Total Holes": "144",
+        "GIR Rank": "164"
+      }
+    },
+    {
+      "rank": 153,
+      "player_id": "27770",
+      "player_name": "Camilo Villegas",
+      "country": "Colombia",
+      "stats": {
+        "%": "19.70%",
+        "Total Birdies": "39",
+        "Total Holes": "198",
+        "GIR Rank": "152"
+      }
+    },
+    {
+      "rank": 154,
+      "player_id": "63121",
+      "player_name": "William Mouw",
+      "country": "United States",
+      "stats": {
+        "%": "19.63%",
+        "Total Birdies": "53",
+        "Total Holes": "270",
+        "GIR Rank": "83"
+      }
+    },
+    {
+      "rank": 155,
+      "player_id": "27644",
+      "player_name": "Brian Harman",
+      "country": "United States",
+      "stats": {
+        "%": "19.58%",
+        "Total Birdies": "74",
+        "Total Holes": "378",
+        "GIR Rank": "153"
+      }
+    },
+    {
+      "rank": 156,
+      "player_id": "39997",
+      "player_name": "Corey Conners",
+      "country": "Canada",
+      "stats": {
+        "%": "19.44%",
+        "Total Birdies": "63",
+        "Total Holes": "324",
+        "GIR Rank": "38"
+      }
+    },
+    {
+      "rank": 156,
+      "player_id": "59567",
+      "player_name": "Emilio Gonzalez",
+      "country": "Mexico",
+      "stats": {
+        "%": "19.44%",
+        "Total Birdies": "42",
+        "Total Holes": "216",
+        "GIR Rank": "154"
+      }
+    },
+    {
+      "rank": 158,
+      "player_id": "49120",
+      "player_name": "Kensei Hirata",
+      "country": "Japan",
+      "stats": {
+        "%": "19.30%",
+        "Total Birdies": "66",
+        "Total Holes": "342",
+        "GIR Rank": "56"
+      }
+    },
+    {
+      "rank": 159,
+      "player_id": "37076",
+      "player_name": "Marcelo Rozo",
+      "country": "Colombia",
+      "stats": {
+        "%": "19.28%",
+        "Total Birdies": "59",
+        "Total Holes": "306",
+        "GIR Rank": "140"
+      }
+    },
+    {
+      "rank": 160,
+      "player_id": "56781",
+      "player_name": "Isaiah Salinda",
+      "country": "United States",
+      "stats": {
+        "%": "19.26%",
+        "Total Birdies": "52",
+        "Total Holes": "270",
+        "GIR Rank": "103"
+      }
+    },
+    {
+      "rank": 161,
+      "player_id": "49590",
+      "player_name": "Frankie Capan III",
+      "country": "United States",
+      "stats": {
+        "%": "19.19%",
+        "Total Birdies": "38",
+        "Total Holes": "198",
+        "GIR Rank": "174"
+      }
+    },
+    {
+      "rank": 162,
+      "player_id": "27649",
+      "player_name": "Brandt Snedeker",
+      "country": "United States",
+      "stats": {
+        "%": "19.14%",
+        "Total Birdies": "31",
+        "Total Holes": "162",
+        "GIR Rank": "137"
+      }
+    },
+    {
+      "rank": 163,
+      "player_id": "51696",
+      "player_name": "Rico Hoey",
+      "country": "Philippines",
+      "stats": {
+        "%": "19.05%",
+        "Total Birdies": "72",
+        "Total Holes": "378",
+        "GIR Rank": "114"
+      }
+    },
+    {
+      "rank": 163,
+      "player_id": "36801",
+      "player_name": "Mark Hubbard",
+      "country": "United States",
+      "stats": {
+        "%": "19.05%",
+        "Total Birdies": "72",
+        "Total Holes": "378",
+        "GIR Rank": "135"
+      }
+    },
+    {
+      "rank": 165,
+      "player_id": "59006",
+      "player_name": "Davis Chatfield",
+      "country": "United States",
+      "stats": {
+        "%": "18.75%",
+        "Total Birdies": "54",
+        "Total Holes": "288",
+        "GIR Rank": "127"
+      }
+    },
+    {
+      "rank": 166,
+      "player_id": "54576",
+      "player_name": "Patrick Fishburn",
+      "country": "United States",
+      "stats": {
+        "%": "18.69%",
+        "Total Birdies": "37",
+        "Total Holes": "198",
+        "GIR Rank": "76"
+      }
+    },
+    {
+      "rank": 166,
+      "player_id": "36529",
+      "player_name": "S.T. Lee",
+      "country": "Republic of Korea",
+      "stats": {
+        "%": "18.69%",
+        "Total Birdies": "37",
+        "Total Holes": "198",
+        "GIR Rank": "178"
+      }
+    },
+    {
+      "rank": 168,
+      "player_id": "27064",
+      "player_name": "Jhonattan Vegas",
+      "country": "Venezuela",
+      "stats": {
+        "%": "18.63%",
+        "Total Birdies": "57",
+        "Total Holes": "306",
+        "GIR Rank": "171"
+      }
+    },
+    {
+      "rank": 169,
+      "player_id": "33968",
+      "player_name": "Thorbjørn Olesen",
+      "country": "Denmark",
+      "stats": {
+        "%": "18.06%",
+        "Total Birdies": "26",
+        "Total Holes": "144",
+        "GIR Rank": "3"
+      }
+    },
+    {
+      "rank": 170,
+      "player_id": "46443",
+      "player_name": "Brian Campbell",
+      "country": "United States",
+      "stats": {
+        "%": "17.97%",
+        "Total Birdies": "55",
+        "Total Holes": "306",
+        "GIR Rank": "177"
+      }
+    },
+    {
+      "rank": 170,
+      "player_id": "54422",
+      "player_name": "Christo Lamprecht",
+      "country": "South Africa",
+      "stats": {
+        "%": "17.97%",
+        "Total Birdies": "55",
+        "Total Holes": "306",
+        "GIR Rank": "160"
+      }
+    },
+    {
+      "rank": 172,
+      "player_id": "38991",
+      "player_name": "Alejandro Tosti",
+      "country": "Argentina",
+      "stats": {
+        "%": "17.95%",
+        "Total Birdies": "42",
+        "Total Holes": "234",
+        "GIR Rank": "176"
+      }
+    },
+    {
+      "rank": 173,
+      "player_id": "59866",
+      "player_name": "Nick Dunlap",
+      "country": "United States",
+      "stats": {
+        "%": "17.78%",
+        "Total Birdies": "32",
+        "Total Holes": "180",
+        "GIR Rank": "166"
+      }
+    },
+    {
+      "rank": 174,
+      "player_id": "47393",
+      "player_name": "Jeffrey Kang",
+      "country": "United States",
+      "stats": {
+        "%": "17.09%",
+        "Total Birdies": "40",
+        "Total Holes": "234",
+        "GIR Rank": "175"
+      }
+    },
+    {
+      "rank": 175,
+      "player_id": "45157",
+      "player_name": "Cam Davis",
+      "country": "Australia",
+      "stats": {
+        "%": "16.67%",
+        "Total Birdies": "45",
+        "Total Holes": "270",
+        "GIR Rank": "172"
+      }
+    },
+    {
+      "rank": 175,
+      "player_id": "12716",
+      "player_name": "Charley Hoffman",
+      "country": "United States",
+      "stats": {
+        "%": "16.67%",
+        "Total Birdies": "33",
+        "Total Holes": "198",
+        "GIR Rank": "144"
+      }
+    },
+    {
+      "rank": 175,
+      "player_id": "49766",
+      "player_name": "Hank Lebioda",
+      "country": "United States",
+      "stats": {
+        "%": "16.67%",
+        "Total Birdies": "57",
+        "Total Holes": "342",
+        "GIR Rank": "62"
+      }
+    },
+    {
+      "rank": 178,
+      "player_id": "54421",
+      "player_name": "Garrick Higgo",
+      "country": "South Africa",
+      "stats": {
+        "%": "15.87%",
+        "Total Birdies": "40",
+        "Total Holes": "252",
+        "GIR Rank": "170"
+      }
+    }
+  ]
+}

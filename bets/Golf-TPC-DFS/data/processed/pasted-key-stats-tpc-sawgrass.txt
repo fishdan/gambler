@@ -1,0 +1,15 @@
+Title: Key Stats for TPC Sawgrass
+Metric rows parsed: 20
+Model Top-10 names parsed: 10
+
+Top-10 model ranks:
+1. Rory McIlroy
+2. Tommy Fleetwood
+3. Scottie Scheffler
+4. Matt Fitzpatrick
+5. Si Woo Kim
+6. Christiaan Bezuidenhout
+7. Hideki Matsuyama
+8. Collin Morikawa
+9. Russell Henley
+10. Alex Noren

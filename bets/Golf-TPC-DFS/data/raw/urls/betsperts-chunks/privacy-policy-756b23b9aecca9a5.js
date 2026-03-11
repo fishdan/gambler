@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[9396],{51059:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/privacy-policy",function(){return t(83191)}])},83191:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return _.default}});var _=t(33383)}},function(n){n.O(0,[3383,2888,9774,179],function(){return n(n.s=51059)}),_N_E=n.O()}]);

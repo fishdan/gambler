@@ -1,0 +1,8 @@
+/_next/static/chunks/5987-36aa6f5ee6388250.js
+/_next/static/chunks/6514-8c19c6ce18627ca3.js
+/_next/static/chunks/framework-945b357d4a851f4b.js
+/_next/static/chunks/main-97d8733590d140ed.js
+/_next/static/chunks/pages/_app-4a90505aee9e8611.js
+/_next/static/chunks/pages/golf-betting/%5Barticle_detail_page%5D-3559f5cae63e0a2c.js
+/_next/static/chunks/polyfills-42372ed130431b0a.js
+/_next/static/chunks/webpack-76c411a719319d93.js

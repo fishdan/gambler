@@ -1,3 +1,59 @@
 Gambler Assistant Progress Log
 
 Append a new entry for each session using the template in `start.ai`.
+
+Date: 2026-01-12
+Bet: texans-steelers-2026-01-12
+Goal: Identify the smartest bet given current odds.
+Key data added: DraftKings odds screenshot text; SportsLine preview text; PFR team pages for PIT/HTX.
+Key factors: Steelers home field; outdoor Pittsburgh; Stroud 0-3 under 35F.
+Decisions/notes: Parsed URLs to text; analysis leaned to PIT +3 with low-medium confidence.
+Output summary: Recommendation in analysis/final.md with risks and info gaps.
+
+Date: 2026-01-12
+Bet: texans-steelers-2026-01-12
+Goal: Add weather and mutual-opponent context.
+Key data added: Weather.gov hourly forecast at 8:00 PM ET; mutual opponent list from 2025 PFR schedules.
+Key factors: Mostly clear ~34F, 9 mph SW; mutual opponents list noted (results pending).
+Decisions/notes: Updated factors and analysis to reflect weather and mutual opponents.
+Output summary: Added weather factor and mutual opponents in analysis/final.md.
+
+Date: 2026-01-12
+Bet: texans-steelers-2026-01-12
+Goal: Add mutual-opponent results as factors.
+Key data added: Parsed mutual-opponent results from PFR schedules.
+Key factors: Texans 5-1 (+7.7 avg diff) vs mutual opponents; Steelers 3-3 (-5.7 avg diff).
+Decisions/notes: Updated factors and analysis to reflect relative performance.
+Output summary: Mutual-opponent comparison added to analysis/final.md.
+
+Date: 2026-01-12
+Bet: texans-steelers-2026-01-12
+Goal: Add injuries and line movement.
+Key data added: ESPN scoreboard/summary; line movement; injury list.
+Key factors: Line moved toward HOU and under; injury notes for both teams.
+Decisions/notes: Updated factors and analysis with ESPN data.
+Output summary: Added injuries and line movement to analysis/final.md.
+
+Date: 2026-01-12
+Bet: texans-steelers-2026-01-12
+Goal: Rerun analysis with added factors.
+Key data added: None (used existing mutual opponents, weather, injuries, line movement).
+Key factors: Balanced home/cold vs mutual-opponent edge; noted line movement.
+Decisions/notes: Updated recommendation framing in analysis/final.md.
+Output summary: Analysis rerun and updated.
+
+Date: 2026-02-26
+Bet: rocket_magic
+Goal: Identify the smartest bet against the spread for Rockets vs. Magic using the current DraftKings line.
+Key data added: 2025-26 game logs for HOU/ORL (Basketball-Reference); NBA injury report PDF; ESPN game page.
+Key factors: DK line -2.5; Rockets on back-to-back travel; Magic extra rest; injury uncertainty for Houston; Wagner out/Suggs questionable for Orlando.
+Decisions/notes: Parsed game logs into processed CSVs and summary stats; provided low-confidence lean based on rest/injury uncertainty.
+Output summary: Analysis in analysis/final.md with conditional recommendation and watch items.
+
+Date: 2026-03-11
+Bet: Golf-TPC-DFS
+Goal: Pick 6 golfers for THE PLAYERS daily fantasy lineup with strongest projected scoring profile.
+Key data added: PGA TOUR stat pages (120, 122, 142, 153, 156, 352); CBS preview article; Betsperts article with OCR/image extraction; Ceros expert picks page parse; pasted key-stat/model rankings; pasted Rory injury timeline.
+Key factors: Birdie upside + scoring average + Sawgrass fit + cut/finish equity + expert/model consensus; explicit injury risk discount for Rory pending final status.
+Decisions/notes: Built structured processed files for all sources, including OCR and JSON parses; wrote ranked factors framework; generated risk-adjusted 6-golfer recommendation with conditional Rory swap.
+Output summary: Final recommendation and scenario logic saved to bets/Golf-TPC-DFS/analysis/final.md.

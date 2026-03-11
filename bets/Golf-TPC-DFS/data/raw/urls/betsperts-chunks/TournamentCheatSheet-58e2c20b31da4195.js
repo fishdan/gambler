@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[7002],{22434:function(n,e,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/tournament-cheat-sheet/TournamentCheatSheet",function(){return t(55670)}])}},function(n){n.O(0,[804,9661,8735,3899,6694,5670,2888,9774,179],function(){return n(n.s=22434)}),_N_E=n.O()}]);

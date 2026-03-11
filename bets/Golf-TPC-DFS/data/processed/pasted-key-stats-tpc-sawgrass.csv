@@ -1,0 +1,21 @@
+metric_key,metric_title,player,value
+sg_approach_last24,Strokes-gained approach over last 24 rounds,Austin Smotherman,1.177
+sg_approach_last24,Strokes-gained approach over last 24 rounds,Si Woo Kim,1.12
+sg_approach_last24,Strokes-gained approach over last 24 rounds,Shane Lowry,1.115
+sg_approach_last24,Strokes-gained approach over last 24 rounds,Collin Morikawa,0.982
+sg_approach_last24,Strokes-gained approach over last 24 rounds,Zecheng Dou,0.91
+sg_arg_last24,Strokes-gained around the green over last 24 rounds,Christiaan Bezuidenhout,0.664
+sg_arg_last24,Strokes-gained around the green over last 24 rounds,Jason Day,0.617
+sg_arg_last24,Strokes-gained around the green over last 24 rounds,Hideki Matsuyama,0.607
+sg_arg_last24,Strokes-gained around the green over last 24 rounds,Justin Thomas,0.552
+sg_arg_last24,Strokes-gained around the green over last 24 rounds,Stephan Jaeger,0.551
+fairways_gained_last24,Fairways Gained over the last 24 rounds,Joel Dahmen,2.222
+fairways_gained_last24,Fairways Gained over the last 24 rounds,Andrew Putnam,1.981
+fairways_gained_last24,Fairways Gained over the last 24 rounds,Si Woo Kim,1.609
+fairways_gained_last24,Fairways Gained over the last 24 rounds,Lucas Glover,1.344
+fairways_gained_last24,Fairways Gained over the last 24 rounds,Matt Fitzpatrick,1.307
+birdie_or_better_gained_pct,Birdie-or-Better Gained Percentage,Scottie Scheffler,1.541
+birdie_or_better_gained_pct,Birdie-or-Better Gained Percentage,Andrew Putnam,1.248
+birdie_or_better_gained_pct,Birdie-or-Better Gained Percentage,Rory McIlroy,1.243
+birdie_or_better_gained_pct,Birdie-or-Better Gained Percentage,Jacob Bridgeman,1.233
+birdie_or_better_gained_pct,Birdie-or-Better Gained Percentage,Rick Castillo,1.224

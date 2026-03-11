@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[3203],{28076:function(n,e,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/live-leaderboard/LiveLeaderboard",function(){return _(67219)}])}},function(n){n.O(0,[6694,7219,2888,9774,179],function(){return n(n.s=28076)}),_N_E=n.O()}]);

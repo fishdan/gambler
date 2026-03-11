@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5820],{42365:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/recent-form",function(){return t(43225)}])},43225:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return e.default}});var e=t(72896)}},function(n){n.O(0,[2896,2888,9774,179],function(){return n(n.s=42365)}),_N_E=n.O()}]);

@@ -1,0 +1,146 @@
+{
+  "source": "user_paste",
+  "title": "Key Stats for TPC Sawgrass",
+  "metric_leaders": [
+    {
+      "metric_key": "sg_approach_last24",
+      "metric_title": "Strokes-gained approach over last 24 rounds",
+      "player": "Austin Smotherman",
+      "value": 1.177
+    },
+    {
+      "metric_key": "sg_approach_last24",
+      "metric_title": "Strokes-gained approach over last 24 rounds",
+      "player": "Si Woo Kim",
+      "value": 1.12
+    },
+    {
+      "metric_key": "sg_approach_last24",
+      "metric_title": "Strokes-gained approach over last 24 rounds",
+      "player": "Shane Lowry",
+      "value": 1.115
+    },
+    {
+      "metric_key": "sg_approach_last24",
+      "metric_title": "Strokes-gained approach over last 24 rounds",
+      "player": "Collin Morikawa",
+      "value": 0.982
+    },
+    {
+      "metric_key": "sg_approach_last24",
+      "metric_title": "Strokes-gained approach over last 24 rounds",
+      "player": "Zecheng Dou",
+      "value": 0.91
+    },
+    {
+      "metric_key": "sg_arg_last24",
+      "metric_title": "Strokes-gained around the green over last 24 rounds",
+      "player": "Christiaan Bezuidenhout",
+      "value": 0.664
+    },
+    {
+      "metric_key": "sg_arg_last24",
+      "metric_title": "Strokes-gained around the green over last 24 rounds",
+      "player": "Jason Day",
+      "value": 0.617
+    },
+    {
+      "metric_key": "sg_arg_last24",
+      "metric_title": "Strokes-gained around the green over last 24 rounds",
+      "player": "Hideki Matsuyama",
+      "value": 0.607
+    },
+    {
+      "metric_key": "sg_arg_last24",
+      "metric_title": "Strokes-gained around the green over last 24 rounds",
+      "player": "Justin Thomas",
+      "value": 0.552
+    },
+    {
+      "metric_key": "sg_arg_last24",
+      "metric_title": "Strokes-gained around the green over last 24 rounds",
+      "player": "Stephan Jaeger",
+      "value": 0.551
+    },
+    {
+      "metric_key": "fairways_gained_last24",
+      "metric_title": "Fairways Gained over the last 24 rounds",
+      "player": "Joel Dahmen",
+      "value": 2.222
+    },
+    {
+      "metric_key": "fairways_gained_last24",
+      "metric_title": "Fairways Gained over the last 24 rounds",
+      "player": "Andrew Putnam",
+      "value": 1.981
+    },
+    {
+      "metric_key": "fairways_gained_last24",
+      "metric_title": "Fairways Gained over the last 24 rounds",
+      "player": "Si Woo Kim",
+      "value": 1.609
+    },
+    {
+      "metric_key": "fairways_gained_last24",
+      "metric_title": "Fairways Gained over the last 24 rounds",
+      "player": "Lucas Glover",
+      "value": 1.344
+    },
+    {
+      "metric_key": "fairways_gained_last24",
+      "metric_title": "Fairways Gained over the last 24 rounds",
+      "player": "Matt Fitzpatrick",
+      "value": 1.307
+    },
+    {
+      "metric_key": "birdie_or_better_gained_pct",
+      "metric_title": "Birdie-or-Better Gained Percentage",
+      "player": "Scottie Scheffler",
+      "value": 1.541
+    },
+    {
+      "metric_key": "birdie_or_better_gained_pct",
+      "metric_title": "Birdie-or-Better Gained Percentage",
+      "player": "Andrew Putnam",
+      "value": 1.248
+    },
+    {
+      "metric_key": "birdie_or_better_gained_pct",
+      "metric_title": "Birdie-or-Better Gained Percentage",
+      "player": "Rory McIlroy",
+      "value": 1.243
+    },
+    {
+      "metric_key": "birdie_or_better_gained_pct",
+      "metric_title": "Birdie-or-Better Gained Percentage",
+      "player": "Jacob Bridgeman",
+      "value": 1.233
+    },
+    {
+      "metric_key": "birdie_or_better_gained_pct",
+      "metric_title": "Birdie-or-Better Gained Percentage",
+      "player": "Rick Castillo",
+      "value": 1.224
+    }
+  ],
+  "model_weights_pct": {
+    "We start with strokes-gained approach over the last 24 rounds": 20,
+    "followed not far behind by strokes-gained around the Green in the last 24": 15,
+    "We then sprinkle in a lot more with strokes-gained putting on Bermuda": 8,
+    "and strokes-gained par-5s": 7,
+    "and then some Pete Dye comp courses with strokes-gained TPC River Highlands": 3,
+    "and Harbour Town": 2
+  },
+  "model_top10": [
+    "Rory McIlroy",
+    "Tommy Fleetwood",
+    "Scottie Scheffler",
+    "Matt Fitzpatrick",
+    "Si Woo Kim",
+    "Christiaan Bezuidenhout",
+    "Hideki Matsuyama",
+    "Collin Morikawa",
+    "Russell Henley",
+    "Alex Noren"
+  ]
+}

@@ -1,0 +1,1621 @@
+{
+  "source_url": "https://www.pgatour.com/stats/detail/156",
+  "stat_id": "156",
+  "stat_title": "Birdie Average",
+  "season": "2026",
+  "year": 2026,
+  "last_processed": "Through the Arnold Palmer Invitational presented by Mastercard, Mar 8",
+  "rows": [
+    {
+      "rank": 1,
+      "player_id": "46046",
+      "player_name": "Scottie Scheffler",
+      "country": "United States",
+      "birdie_avg": "5.60",
+      "birdies": "112",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 2,
+      "player_id": "28237",
+      "player_name": "Rory McIlroy",
+      "country": "Northern Ireland",
+      "birdie_avg": "5.30",
+      "birdies": "53",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 3,
+      "player_id": "60004",
+      "player_name": "Jacob Bridgeman",
+      "country": "United States",
+      "birdie_avg": "5.17",
+      "birdies": "124",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 4,
+      "player_id": "59836",
+      "player_name": "Pierceson Coody",
+      "country": "United States",
+      "birdie_avg": "5.08",
+      "birdies": "132",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 5,
+      "player_id": "52955",
+      "player_name": "Ludvig Åberg",
+      "country": "Sweden",
+      "birdie_avg": "5.00",
+      "birdies": "80",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 5,
+      "player_id": "59440",
+      "player_name": "Ricky Castillo",
+      "country": "United States",
+      "birdie_avg": "5.00",
+      "birdies": "100",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 5,
+      "player_id": "36326",
+      "player_name": "David Lipsky",
+      "country": "United States",
+      "birdie_avg": "5.00",
+      "birdies": "70",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 8,
+      "player_id": "56630",
+      "player_name": "Akshay Bhatia",
+      "country": "United States",
+      "birdie_avg": "4.90",
+      "birdies": "103",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 8,
+      "player_id": "66417",
+      "player_name": "Blades Brown",
+      "country": "United States",
+      "birdie_avg": "4.90",
+      "birdies": "49",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 8,
+      "player_id": "37378",
+      "player_name": "Min Woo Lee",
+      "country": "Australia",
+      "birdie_avg": "4.90",
+      "birdies": "98",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 11,
+      "player_id": "50525",
+      "player_name": "Collin Morikawa",
+      "country": "United States",
+      "birdie_avg": "4.83",
+      "birdies": "87",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 12,
+      "player_id": "34099",
+      "player_name": "Harris English",
+      "country": "United States",
+      "birdie_avg": "4.79",
+      "birdies": "115",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 13,
+      "player_id": "51766",
+      "player_name": "Wyndham Clark",
+      "country": "United States",
+      "birdie_avg": "4.75",
+      "birdies": "95",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 13,
+      "player_id": "37455",
+      "player_name": "Si Woo Kim",
+      "country": "Republic of Korea",
+      "birdie_avg": "4.75",
+      "birdies": "133",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 15,
+      "player_id": "34098",
+      "player_name": "Russell Henley",
+      "country": "United States",
+      "birdie_avg": "4.72",
+      "birdies": "85",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 16,
+      "player_id": "33204",
+      "player_name": "Shane Lowry",
+      "country": "Ireland",
+      "birdie_avg": "4.71",
+      "birdies": "66",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 17,
+      "player_id": "52215",
+      "player_name": "Robert MacIntyre",
+      "country": "Scotland",
+      "birdie_avg": "4.70",
+      "birdies": "94",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 18,
+      "player_id": "40098",
+      "player_name": "Matt Fitzpatrick",
+      "country": "England",
+      "birdie_avg": "4.65",
+      "birdies": "93",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 18,
+      "player_id": "51977",
+      "player_name": "Max Greyserman",
+      "country": "United States",
+      "birdie_avg": "4.65",
+      "birdies": "93",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 20,
+      "player_id": "51600",
+      "player_name": "Jimmy Stanger",
+      "country": "United States",
+      "birdie_avg": "4.64",
+      "birdies": "51",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 21,
+      "player_id": "23108",
+      "player_name": "Matt Kuchar",
+      "country": "United States",
+      "birdie_avg": "4.63",
+      "birdies": "37",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 21,
+      "player_id": "50095",
+      "player_name": "Austin Smotherman",
+      "country": "United States",
+      "birdie_avg": "4.63",
+      "birdies": "74",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 23,
+      "player_id": "47995",
+      "player_name": "Davis Riley",
+      "country": "United States",
+      "birdie_avg": "4.61",
+      "birdies": "83",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 24,
+      "player_id": "57975",
+      "player_name": "Harry Hall",
+      "country": "England",
+      "birdie_avg": "4.60",
+      "birdies": "92",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 25,
+      "player_id": "36799",
+      "player_name": "Stephan Jaeger",
+      "country": "Germany",
+      "birdie_avg": "4.59",
+      "birdies": "78",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 26,
+      "player_id": "59018",
+      "player_name": "Ryan Gerard",
+      "country": "United States",
+      "birdie_avg": "4.58",
+      "birdies": "119",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 27,
+      "player_id": "47420",
+      "player_name": "Jake Knapp",
+      "country": "United States",
+      "birdie_avg": "4.55",
+      "birdies": "91",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 28,
+      "player_id": "22405",
+      "player_name": "Justin Rose",
+      "country": "England",
+      "birdie_avg": "4.53",
+      "birdies": "68",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 29,
+      "player_id": "60386",
+      "player_name": "Sudarshan Yellamaraju",
+      "country": "Canada",
+      "birdie_avg": "4.52",
+      "birdies": "104",
+      "total_rounds": "23"
+    },
+    {
+      "rank": 30,
+      "player_id": "29936",
+      "player_name": "Ryan Fox",
+      "country": "New Zealand",
+      "birdie_avg": "4.50",
+      "birdies": "72",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 30,
+      "player_id": "59095",
+      "player_name": "Chris Gotterup",
+      "country": "United States",
+      "birdie_avg": "4.50",
+      "birdies": "99",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 30,
+      "player_id": "51287",
+      "player_name": "Ryo Hisatsune",
+      "country": "Japan",
+      "birdie_avg": "4.50",
+      "birdies": "117",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 30,
+      "player_id": "57366",
+      "player_name": "Cameron Young",
+      "country": "United States",
+      "birdie_avg": "4.50",
+      "birdies": "90",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 34,
+      "player_id": "49960",
+      "player_name": "Sepp Straka",
+      "country": "Austria",
+      "birdie_avg": "4.47",
+      "birdies": "85",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 35,
+      "player_id": "32102",
+      "player_name": "Rickie Fowler",
+      "country": "United States",
+      "birdie_avg": "4.45",
+      "birdies": "89",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 36,
+      "player_id": "35310",
+      "player_name": "Lanto Griffin",
+      "country": "United States",
+      "birdie_avg": "4.44",
+      "birdies": "40",
+      "total_rounds": "9"
+    },
+    {
+      "rank": 37,
+      "player_id": "40250",
+      "player_name": "Taylor Pendrith",
+      "country": "Canada",
+      "birdie_avg": "4.43",
+      "birdies": "93",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 38,
+      "player_id": "37338",
+      "player_name": "Zecheng Dou",
+      "country": "People’s Rep of China",
+      "birdie_avg": "4.42",
+      "birdies": "106",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 38,
+      "player_id": "30911",
+      "player_name": "Tommy Fleetwood",
+      "country": "England",
+      "birdie_avg": "4.42",
+      "birdies": "53",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 38,
+      "player_id": "59141",
+      "player_name": "Matt McCarty",
+      "country": "United States",
+      "birdie_avg": "4.42",
+      "birdies": "115",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 41,
+      "player_id": "46442",
+      "player_name": "Maverick McNealy",
+      "country": "United States",
+      "birdie_avg": "4.41",
+      "birdies": "97",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 41,
+      "player_id": "39335",
+      "player_name": "Kevin Roy",
+      "country": "United States",
+      "birdie_avg": "4.41",
+      "birdies": "75",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 43,
+      "player_id": "52686",
+      "player_name": "Rasmus Højgaard",
+      "country": "Denmark",
+      "birdie_avg": "4.39",
+      "birdies": "79",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 44,
+      "player_id": "35450",
+      "player_name": "Patrick Cantlay",
+      "country": "United States",
+      "birdie_avg": "4.38",
+      "birdies": "70",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 44,
+      "player_id": "51997",
+      "player_name": "Andrew Novak",
+      "country": "United States",
+      "birdie_avg": "4.38",
+      "birdies": "92",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 46,
+      "player_id": "35532",
+      "player_name": "Tom Hoge",
+      "country": "United States",
+      "birdie_avg": "4.36",
+      "birdies": "96",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 47,
+      "player_id": "40026",
+      "player_name": "Daniel Berger",
+      "country": "United States",
+      "birdie_avg": "4.35",
+      "birdies": "113",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 47,
+      "player_id": "27349",
+      "player_name": "Alex Noren",
+      "country": "Sweden",
+      "birdie_avg": "4.35",
+      "birdies": "74",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 49,
+      "player_id": "39546",
+      "player_name": "Keith Mitchell",
+      "country": "United States",
+      "birdie_avg": "4.32",
+      "birdies": "121",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 50,
+      "player_id": "28089",
+      "player_name": "Jason Day",
+      "country": "Australia",
+      "birdie_avg": "4.31",
+      "birdies": "69",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 51,
+      "player_id": "24502",
+      "player_name": "Adam Scott",
+      "country": "Australia",
+      "birdie_avg": "4.30",
+      "birdies": "86",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 52,
+      "player_id": "36699",
+      "player_name": "Patrick Rodgers",
+      "country": "United States",
+      "birdie_avg": "4.29",
+      "birdies": "120",
+      "total_rounds": "28"
+    },
+    {
+      "rank": 53,
+      "player_id": "46464",
+      "player_name": "Jordan Smith",
+      "country": "England",
+      "birdie_avg": "4.28",
+      "birdies": "77",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 54,
+      "player_id": "29725",
+      "player_name": "Tony Finau",
+      "country": "United States",
+      "birdie_avg": "4.26",
+      "birdies": "81",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 55,
+      "player_id": "52513",
+      "player_name": "Carson Young",
+      "country": "United States",
+      "birdie_avg": "4.25",
+      "birdies": "51",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 56,
+      "player_id": "51349",
+      "player_name": "Nico Echavarria",
+      "country": "Colombia",
+      "birdie_avg": "4.24",
+      "birdies": "89",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 57,
+      "player_id": "48153",
+      "player_name": "Matthieu Pavon",
+      "country": "France",
+      "birdie_avg": "4.23",
+      "birdies": "93",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 57,
+      "player_id": "55893",
+      "player_name": "Sam Stevens",
+      "country": "United States",
+      "birdie_avg": "4.23",
+      "birdies": "110",
+      "total_rounds": "26"
+    },
+    {
+      "rank": 59,
+      "player_id": "65256",
+      "player_name": "David Ford",
+      "country": "United States",
+      "birdie_avg": "4.22",
+      "birdies": "76",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 60,
+      "player_id": "32839",
+      "player_name": "Hideki Matsuyama",
+      "country": "Japan",
+      "birdie_avg": "4.21",
+      "birdies": "101",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 61,
+      "player_id": "49771",
+      "player_name": "J.T. Poston",
+      "country": "United States",
+      "birdie_avg": "4.19",
+      "birdies": "67",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 62,
+      "player_id": "57586",
+      "player_name": "Jesper Svensson",
+      "country": "Sweden",
+      "birdie_avg": "4.18",
+      "birdies": "46",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 63,
+      "player_id": "45522",
+      "player_name": "Christiaan Bezuidenhout",
+      "country": "South Africa",
+      "birdie_avg": "4.17",
+      "birdies": "75",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 63,
+      "player_id": "63454",
+      "player_name": "Johnny Keefer",
+      "country": "United States",
+      "birdie_avg": "4.17",
+      "birdies": "75",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 63,
+      "player_id": "28252",
+      "player_name": "Seamus Power",
+      "country": "Ireland",
+      "birdie_avg": "4.17",
+      "birdies": "75",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 63,
+      "player_id": "37275",
+      "player_name": "Sam Ryder",
+      "country": "United States",
+      "birdie_avg": "4.17",
+      "birdies": "50",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 67,
+      "player_id": "61522",
+      "player_name": "Michael Brennan",
+      "country": "United States",
+      "birdie_avg": "4.16",
+      "birdies": "79",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 67,
+      "player_id": "57362",
+      "player_name": "Austin Eckroat",
+      "country": "United States",
+      "birdie_avg": "4.16",
+      "birdies": "79",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 69,
+      "player_id": "47504",
+      "player_name": "Sam Burns",
+      "country": "United States",
+      "birdie_avg": "4.14",
+      "birdies": "58",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 69,
+      "player_id": "50286",
+      "player_name": "A.J. Ewart",
+      "country": "Canada",
+      "birdie_avg": "4.14",
+      "birdies": "91",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 69,
+      "player_id": "54591",
+      "player_name": "Ben Griffin",
+      "country": "United States",
+      "birdie_avg": "4.14",
+      "birdies": "91",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 69,
+      "player_id": "46340",
+      "player_name": "Alex Smalley",
+      "country": "United States",
+      "birdie_avg": "4.14",
+      "birdies": "91",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 73,
+      "player_id": "39977",
+      "player_name": "Max Homa",
+      "country": "United States",
+      "birdie_avg": "4.11",
+      "birdies": "74",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 73,
+      "player_id": "34046",
+      "player_name": "Jordan Spieth",
+      "country": "United States",
+      "birdie_avg": "4.11",
+      "birdies": "74",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 73,
+      "player_id": "52666",
+      "player_name": "Sami Valimaki",
+      "country": "Finland",
+      "birdie_avg": "4.11",
+      "birdies": "78",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 73,
+      "player_id": "54607",
+      "player_name": "Danny Walker",
+      "country": "United States",
+      "birdie_avg": "4.11",
+      "birdies": "78",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 77,
+      "player_id": "34256",
+      "player_name": "Andrew Putnam",
+      "country": "United States",
+      "birdie_avg": "4.08",
+      "birdies": "49",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 77,
+      "player_id": "27214",
+      "player_name": "Kevin Streelman",
+      "country": "United States",
+      "birdie_avg": "4.08",
+      "birdies": "53",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 77,
+      "player_id": "40006",
+      "player_name": "Erik van Rooyen",
+      "country": "South Africa",
+      "birdie_avg": "4.08",
+      "birdies": "53",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 80,
+      "player_id": "47591",
+      "player_name": "Eric Cole",
+      "country": "United States",
+      "birdie_avg": "4.06",
+      "birdies": "73",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 80,
+      "player_id": "48081",
+      "player_name": "Xander Schauffele",
+      "country": "United States",
+      "birdie_avg": "4.06",
+      "birdies": "73",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 82,
+      "player_id": "34021",
+      "player_name": "Bud Cauley",
+      "country": "United States",
+      "birdie_avg": "4.05",
+      "birdies": "85",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 82,
+      "player_id": "39975",
+      "player_name": "Michael Kim",
+      "country": "United States",
+      "birdie_avg": "4.05",
+      "birdies": "85",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 84,
+      "player_id": "28723",
+      "player_name": "John Parry",
+      "country": "England",
+      "birdie_avg": "4.04",
+      "birdies": "97",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 84,
+      "player_id": "51634",
+      "player_name": "Sahith Theegala",
+      "country": "United States",
+      "birdie_avg": "4.04",
+      "birdies": "113",
+      "total_rounds": "28"
+    },
+    {
+      "rank": null,
+      "player_id": null,
+      "player_name": null,
+      "country": null,
+      "birdie_avg": null,
+      "birdies": null,
+      "total_rounds": null
+    },
+    {
+      "rank": 86,
+      "player_id": "40058",
+      "player_name": "Zac Blair",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "32",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 86,
+      "player_id": "57259",
+      "player_name": "Dan Brown",
+      "country": "England",
+      "birdie_avg": "4.00",
+      "birdies": "68",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 86,
+      "player_id": "57123",
+      "player_name": "Steven Fisk",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "60",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 86,
+      "player_id": "54628",
+      "player_name": "Lee Hodges",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "52",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 86,
+      "player_id": "52453",
+      "player_name": "Nicolai Højgaard",
+      "country": "Denmark",
+      "birdie_avg": "4.00",
+      "birdies": "64",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 86,
+      "player_id": "50188",
+      "player_name": "S.H. Kim",
+      "country": "Republic of Korea",
+      "birdie_avg": "4.00",
+      "birdies": "88",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 86,
+      "player_id": "30926",
+      "player_name": "Chris Kirk",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "68",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 86,
+      "player_id": "59143",
+      "player_name": "Mac Meissner",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "72",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 86,
+      "player_id": "57900",
+      "player_name": "Chandler Phillips",
+      "country": "United States",
+      "birdie_avg": "4.00",
+      "birdies": "72",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 86,
+      "player_id": "40115",
+      "player_name": "Adam Svensson",
+      "country": "Canada",
+      "birdie_avg": "4.00",
+      "birdies": "60",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 96,
+      "player_id": "48117",
+      "player_name": "Kurt Kitayama",
+      "country": "United States",
+      "birdie_avg": "3.96",
+      "birdies": "91",
+      "total_rounds": "23"
+    },
+    {
+      "rank": 97,
+      "player_id": "35296",
+      "player_name": "Haotong Li",
+      "country": "People’s Rep of China",
+      "birdie_avg": "3.95",
+      "birdies": "79",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 98,
+      "player_id": "32070",
+      "player_name": "Rafael Campos",
+      "country": "Puerto Rico",
+      "birdie_avg": "3.94",
+      "birdies": "63",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 98,
+      "player_id": "52375",
+      "player_name": "Doug Ghim",
+      "country": "United States",
+      "birdie_avg": "3.94",
+      "birdies": "67",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 98,
+      "player_id": "46717",
+      "player_name": "Viktor Hovland",
+      "country": "Norway",
+      "birdie_avg": "3.94",
+      "birdies": "63",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 98,
+      "player_id": "52689",
+      "player_name": "Rasmus Neergaard-Petersen",
+      "country": "Denmark",
+      "birdie_avg": "3.94",
+      "birdies": "63",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 102,
+      "player_id": "48001",
+      "player_name": "Zach Bauchou",
+      "country": "United States",
+      "birdie_avg": "3.92",
+      "birdies": "94",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 102,
+      "player_id": "54304",
+      "player_name": "Karl Vilips",
+      "country": "Australia",
+      "birdie_avg": "3.92",
+      "birdies": "47",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 104,
+      "player_id": "66743",
+      "player_name": "Luke Clanton",
+      "country": "United States",
+      "birdie_avg": "3.91",
+      "birdies": "43",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 104,
+      "player_id": "34587",
+      "player_name": "Chan Kim",
+      "country": "United States",
+      "birdie_avg": "3.91",
+      "birdies": "43",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 106,
+      "player_id": "36689",
+      "player_name": "Brooks Koepka",
+      "country": "United States",
+      "birdie_avg": "3.90",
+      "birdies": "39",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 107,
+      "player_id": "54783",
+      "player_name": "Dylan Wu",
+      "country": "United States",
+      "birdie_avg": "3.89",
+      "birdies": "70",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 108,
+      "player_id": "24024",
+      "player_name": "Zach Johnson",
+      "country": "United States",
+      "birdie_avg": "3.88",
+      "birdies": "31",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 108,
+      "player_id": "39327",
+      "player_name": "Ben Silverman",
+      "country": "Canada",
+      "birdie_avg": "3.88",
+      "birdies": "31",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 108,
+      "player_id": "25493",
+      "player_name": "Nick Taylor",
+      "country": "Canada",
+      "birdie_avg": "3.88",
+      "birdies": "93",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 108,
+      "player_id": "51894",
+      "player_name": "Vince Whaley",
+      "country": "United States",
+      "birdie_avg": "3.88",
+      "birdies": "66",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 112,
+      "player_id": "35461",
+      "player_name": "Beau Hossler",
+      "country": "United States",
+      "birdie_avg": "3.87",
+      "birdies": "58",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 113,
+      "player_id": "47983",
+      "player_name": "Chad Ramey",
+      "country": "United States",
+      "birdie_avg": "3.86",
+      "birdies": "85",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 113,
+      "player_id": "39324",
+      "player_name": "J.J. Spaun",
+      "country": "United States",
+      "birdie_avg": "3.86",
+      "birdies": "54",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 115,
+      "player_id": "50497",
+      "player_name": "Adrien Dumont de Chassart",
+      "country": "Belgium",
+      "birdie_avg": "3.85",
+      "birdies": "77",
+      "total_rounds": "20"
+    },
+    {
+      "rank": 115,
+      "player_id": "45242",
+      "player_name": "Kevin Yu",
+      "country": "Chinese Taipei",
+      "birdie_avg": "3.85",
+      "birdies": "50",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 117,
+      "player_id": "35506",
+      "player_name": "Mackenzie Hughes",
+      "country": "Canada",
+      "birdie_avg": "3.84",
+      "birdies": "73",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 118,
+      "player_id": "35658",
+      "player_name": "Kris Ventura",
+      "country": "Norway",
+      "birdie_avg": "3.82",
+      "birdies": "42",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 119,
+      "player_id": "49947",
+      "player_name": "Taylor Moore",
+      "country": "United States",
+      "birdie_avg": "3.81",
+      "birdies": "61",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 119,
+      "player_id": "48867",
+      "player_name": "Matti Schmid",
+      "country": "Germany",
+      "birdie_avg": "3.81",
+      "birdies": "103",
+      "total_rounds": "27"
+    },
+    {
+      "rank": 121,
+      "player_id": "33141",
+      "player_name": "Keegan Bradley",
+      "country": "United States",
+      "birdie_avg": "3.79",
+      "birdies": "53",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 121,
+      "player_id": "55182",
+      "player_name": "Tom Kim",
+      "country": "Republic of Korea",
+      "birdie_avg": "3.79",
+      "birdies": "91",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 121,
+      "player_id": "51950",
+      "player_name": "Max McGreevy",
+      "country": "United States",
+      "birdie_avg": "3.79",
+      "birdies": "91",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 121,
+      "player_id": "55573",
+      "player_name": "John VanDerLaan",
+      "country": "United States",
+      "birdie_avg": "3.79",
+      "birdies": "72",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 125,
+      "player_id": "34371",
+      "player_name": "Adrien Saddier",
+      "country": "France",
+      "birdie_avg": "3.78",
+      "birdies": "68",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 126,
+      "player_id": "57364",
+      "player_name": "Michael Thorbjornsen",
+      "country": "United States",
+      "birdie_avg": "3.76",
+      "birdies": "79",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 127,
+      "player_id": "29420",
+      "player_name": "Billy Horschel",
+      "country": "United States",
+      "birdie_avg": "3.75",
+      "birdies": "90",
+      "total_rounds": "24"
+    },
+    {
+      "rank": 127,
+      "player_id": "51003",
+      "player_name": "Marco Penge",
+      "country": "England",
+      "birdie_avg": "3.75",
+      "birdies": "45",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 129,
+      "player_id": "32757",
+      "player_name": "Patton Kizzire",
+      "country": "United States",
+      "birdie_avg": "3.73",
+      "birdies": "56",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 129,
+      "player_id": "34466",
+      "player_name": "Peter Malnati",
+      "country": "United States",
+      "birdie_avg": "3.73",
+      "birdies": "56",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 131,
+      "player_id": "60067",
+      "player_name": "Joe Highsmith",
+      "country": "United States",
+      "birdie_avg": "3.71",
+      "birdies": "78",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 131,
+      "player_id": "63343",
+      "player_name": "Aldrich Potgieter",
+      "country": "South Africa",
+      "birdie_avg": "3.71",
+      "birdies": "63",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 133,
+      "player_id": "34076",
+      "player_name": "Joel Dahmen",
+      "country": "United States",
+      "birdie_avg": "3.69",
+      "birdies": "59",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 133,
+      "player_id": "64442",
+      "player_name": "Gordon Sargent",
+      "country": "United States",
+      "birdie_avg": "3.69",
+      "birdies": "48",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 133,
+      "player_id": "60019",
+      "player_name": "Jackson Suber",
+      "country": "United States",
+      "birdie_avg": "3.69",
+      "birdies": "48",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 136,
+      "player_id": "31646",
+      "player_name": "Emiliano Grillo",
+      "country": "Argentina",
+      "birdie_avg": "3.68",
+      "birdies": "70",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 136,
+      "player_id": "47993",
+      "player_name": "Denny McCarthy",
+      "country": "United States",
+      "birdie_avg": "3.68",
+      "birdies": "81",
+      "total_rounds": "22"
+    },
+    {
+      "rank": 136,
+      "player_id": "58168",
+      "player_name": "Davis Thompson",
+      "country": "United States",
+      "birdie_avg": "3.68",
+      "birdies": "70",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 139,
+      "player_id": "54788",
+      "player_name": "Chandler Blanchet",
+      "country": "United States",
+      "birdie_avg": "3.67",
+      "birdies": "55",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 140,
+      "player_id": "29535",
+      "player_name": "Brice Garnett",
+      "country": "United States",
+      "birdie_avg": "3.65",
+      "birdies": "62",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 140,
+      "player_id": "55851",
+      "player_name": "Pontus Nyholm",
+      "country": "Sweden",
+      "birdie_avg": "3.65",
+      "birdies": "62",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 142,
+      "player_id": "49855",
+      "player_name": "Kristoffer Reitan",
+      "country": "Norway",
+      "birdie_avg": "3.64",
+      "birdies": "51",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 142,
+      "player_id": "31323",
+      "player_name": "Gary Woodland",
+      "country": "United States",
+      "birdie_avg": "3.64",
+      "birdies": "51",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 144,
+      "player_id": "29221",
+      "player_name": "Webb Simpson",
+      "country": "United States",
+      "birdie_avg": "3.63",
+      "birdies": "29",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 145,
+      "player_id": "25900",
+      "player_name": "Lucas Glover",
+      "country": "United States",
+      "birdie_avg": "3.60",
+      "birdies": "36",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 146,
+      "player_id": "47917",
+      "player_name": "Takumi Kanaya",
+      "country": "Japan",
+      "birdie_avg": "3.58",
+      "birdies": "68",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 147,
+      "player_id": "49228",
+      "player_name": "Keita Nakajima",
+      "country": "Japan",
+      "birdie_avg": "3.57",
+      "birdies": "50",
+      "total_rounds": "14"
+    },
+    {
+      "rank": 148,
+      "player_id": "40162",
+      "player_name": "Justin Lower",
+      "country": "United States",
+      "birdie_avg": "3.55",
+      "birdies": "39",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 148,
+      "player_id": "27770",
+      "player_name": "Camilo Villegas",
+      "country": "Colombia",
+      "birdie_avg": "3.55",
+      "birdies": "39",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 148,
+      "player_id": "48887",
+      "player_name": "Matt Wallace",
+      "country": "England",
+      "birdie_avg": "3.55",
+      "birdies": "39",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 151,
+      "player_id": "47347",
+      "player_name": "Adam Schenk",
+      "country": "United States",
+      "birdie_avg": "3.53",
+      "birdies": "67",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 151,
+      "player_id": "63807",
+      "player_name": "Neal Shipley",
+      "country": "United States",
+      "birdie_avg": "3.53",
+      "birdies": "53",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 153,
+      "player_id": "46414",
+      "player_name": "Aaron Rai",
+      "country": "England",
+      "birdie_avg": "3.50",
+      "birdies": "56",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 154,
+      "player_id": "49590",
+      "player_name": "Frankie Capan III",
+      "country": "United States",
+      "birdie_avg": "3.45",
+      "birdies": "38",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 155,
+      "player_id": "39997",
+      "player_name": "Corey Conners",
+      "country": "Canada",
+      "birdie_avg": "3.44",
+      "birdies": "62",
+      "total_rounds": "18"
+    },
+    {
+      "rank": 156,
+      "player_id": "59567",
+      "player_name": "Emilio Gonzalez",
+      "country": "Mexico",
+      "birdie_avg": "3.42",
+      "birdies": "41",
+      "total_rounds": "12"
+    },
+    {
+      "rank": 157,
+      "player_id": "63121",
+      "player_name": "William Mouw",
+      "country": "United States",
+      "birdie_avg": "3.40",
+      "birdies": "51",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 158,
+      "player_id": "59006",
+      "player_name": "Davis Chatfield",
+      "country": "United States",
+      "birdie_avg": "3.38",
+      "birdies": "54",
+      "total_rounds": "16"
+    },
+    {
+      "rank": 158,
+      "player_id": "27644",
+      "player_name": "Brian Harman",
+      "country": "United States",
+      "birdie_avg": "3.38",
+      "birdies": "71",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 160,
+      "player_id": "54576",
+      "player_name": "Patrick Fishburn",
+      "country": "United States",
+      "birdie_avg": "3.36",
+      "birdies": "37",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 160,
+      "player_id": "36529",
+      "player_name": "S.T. Lee",
+      "country": "Republic of Korea",
+      "birdie_avg": "3.36",
+      "birdies": "37",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 162,
+      "player_id": "37076",
+      "player_name": "Marcelo Rozo",
+      "country": "Colombia",
+      "birdie_avg": "3.35",
+      "birdies": "57",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 162,
+      "player_id": "27064",
+      "player_name": "Jhonattan Vegas",
+      "country": "Venezuela",
+      "birdie_avg": "3.35",
+      "birdies": "57",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 164,
+      "player_id": "36801",
+      "player_name": "Mark Hubbard",
+      "country": "United States",
+      "birdie_avg": "3.33",
+      "birdies": "70",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 164,
+      "player_id": "56781",
+      "player_name": "Isaiah Salinda",
+      "country": "United States",
+      "birdie_avg": "3.33",
+      "birdies": "50",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 164,
+      "player_id": "27649",
+      "player_name": "Brandt Snedeker",
+      "country": "United States",
+      "birdie_avg": "3.33",
+      "birdies": "30",
+      "total_rounds": "9"
+    },
+    {
+      "rank": 167,
+      "player_id": "49120",
+      "player_name": "Kensei Hirata",
+      "country": "Japan",
+      "birdie_avg": "3.32",
+      "birdies": "63",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 168,
+      "player_id": "51696",
+      "player_name": "Rico Hoey",
+      "country": "Philippines",
+      "birdie_avg": "3.29",
+      "birdies": "69",
+      "total_rounds": "21"
+    },
+    {
+      "rank": 169,
+      "player_id": "33968",
+      "player_name": "Thorbjørn Olesen",
+      "country": "Denmark",
+      "birdie_avg": "3.25",
+      "birdies": "26",
+      "total_rounds": "8"
+    },
+    {
+      "rank": 170,
+      "player_id": "46443",
+      "player_name": "Brian Campbell",
+      "country": "United States",
+      "birdie_avg": "3.24",
+      "birdies": "55",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 170,
+      "player_id": "54422",
+      "player_name": "Christo Lamprecht",
+      "country": "South Africa",
+      "birdie_avg": "3.24",
+      "birdies": "55",
+      "total_rounds": "17"
+    },
+    {
+      "rank": 172,
+      "player_id": "59866",
+      "player_name": "Nick Dunlap",
+      "country": "United States",
+      "birdie_avg": "3.20",
+      "birdies": "32",
+      "total_rounds": "10"
+    },
+    {
+      "rank": 173,
+      "player_id": "38991",
+      "player_name": "Alejandro Tosti",
+      "country": "Argentina",
+      "birdie_avg": "3.08",
+      "birdies": "40",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 174,
+      "player_id": "47393",
+      "player_name": "Jeffrey Kang",
+      "country": "United States",
+      "birdie_avg": "3.00",
+      "birdies": "39",
+      "total_rounds": "13"
+    },
+    {
+      "rank": 175,
+      "player_id": "12716",
+      "player_name": "Charley Hoffman",
+      "country": "United States",
+      "birdie_avg": "2.91",
+      "birdies": "32",
+      "total_rounds": "11"
+    },
+    {
+      "rank": 176,
+      "player_id": "49766",
+      "player_name": "Hank Lebioda",
+      "country": "United States",
+      "birdie_avg": "2.89",
+      "birdies": "55",
+      "total_rounds": "19"
+    },
+    {
+      "rank": 177,
+      "player_id": "45157",
+      "player_name": "Cam Davis",
+      "country": "Australia",
+      "birdie_avg": "2.87",
+      "birdies": "43",
+      "total_rounds": "15"
+    },
+    {
+      "rank": 178,
+      "player_id": "54421",
+      "player_name": "Garrick Higgo",
+      "country": "South Africa",
+      "birdie_avg": "2.86",
+      "birdies": "40",
+      "total_rounds": "14"
+    }
+  ]
+}

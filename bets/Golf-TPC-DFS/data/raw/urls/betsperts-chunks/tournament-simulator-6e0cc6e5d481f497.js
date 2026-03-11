@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1134],{35357:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/tournament-simulator",function(){return t(96640)}])},96640:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return _.default}});var _=t(97507)}},function(n){n.O(0,[7507,2888,9774,179],function(){return n(n.s=35357)}),_N_E=n.O()}]);

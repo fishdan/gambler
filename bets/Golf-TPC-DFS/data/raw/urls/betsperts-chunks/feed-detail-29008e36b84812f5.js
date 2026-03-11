@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5587],{22031:function(n,_,u){(window.__NEXT_P=window.__NEXT_P||[]).push(["/feed-detail",function(){return u(15987)}])}},function(n){n.O(0,[6514,5987,2888,9774,179],function(){return n(n.s=22031)}),_N_E=n.O()}]);

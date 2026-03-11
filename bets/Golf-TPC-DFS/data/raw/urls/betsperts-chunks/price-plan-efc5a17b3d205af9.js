@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[8799],{9014:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/price-plan",function(){return t(68919)}])},68919:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return _.default}});var _=t(82691)}},function(n){n.O(0,[2691,2888,9774,179],function(){return n(n.s=9014)}),_N_E=n.O()}]);

@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[891],{21145:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/tournament-results-report",function(){return t(70394)}])},70394:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return e.default}});var e=t(55274)}},function(n){n.O(0,[5274,2888,9774,179],function(){return n(n.s=21145)}),_N_E=n.O()}]);

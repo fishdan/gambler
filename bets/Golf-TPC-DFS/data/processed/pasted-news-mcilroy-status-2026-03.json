@@ -1,0 +1,32 @@
+{
+  "source": "user_paste",
+  "topic": "Rory McIlroy injury/news timeline",
+  "entries": [
+    {
+      "datetime": "Mar 10, 2026, 10:40 AM",
+      "headline": "McIlroy (back) isn't expected to travel to THE PLAYERS Championship until Wednesday, Todd Lewis of Golf Channel reports.",
+      "analysis": "McIlroy indicated to Lewis that his back spasms are still being stubborn and has delayed his trip to TPC Sawgrass until Wednesday as he gets treatment in South Florida. The defending champion withdrew prior to the start of the third round of the Arnold Palmer Invitational after tweaking his lower back during a practice session. Fantasy managers should exercise caution with McIlroy for the time being."
+    },
+    {
+      "datetime": "Mar 9, 2026, 11:01 AM",
+      "headline": "McIlroy (back) remains listed in the field for THE PLAYERS Championship this week.",
+      "analysis": "McIlroy withdrew from this past week's Arnold Palmer Invitational ahead of his third-round tee time due to muscle spasms in his lower back, but the early exit was deemed precautionary as he looks ahead to defending his titles at THE PLAYERS Championship and the Masters Tournament."
+    },
+    {
+      "datetime": "Mar 7, 2026, 12:37 PM",
+      "headline": "McIlroy withdrew before the third round of the Arnold Palmer Invitational due to a back injury, PGA Tour Communications reports.",
+      "analysis": "It is unknown how severe McIlroy's back injury is, but what is certain is that he will withdraw from the Arnold Invitational with a score of four-under par across three completed rounds in the tournament. McIlroy enters THE PLAYERS Championship next week with a questionable status, and that would be an unfortunate development for him as the reigning champion."
+    }
+  ],
+  "dfs_risk_signal": {
+    "player": "Rory McIlroy",
+    "status_label": "Questionable/Injury-monitor",
+    "risk_level": "HIGH",
+    "key_flags": [
+      "Persistent back spasms noted as of March 10, 2026.",
+      "Recent WD at Arnold Palmer Invitational due to back issue.",
+      "Still listed for THE PLAYERS, but status uncertainty remains."
+    ],
+    "actionable_note": "Treat as high-volatility until final pre-lock status and tee confirmation."
+  }
+}

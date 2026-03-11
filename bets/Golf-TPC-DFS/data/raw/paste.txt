@@ -1,0 +1,59 @@
+Paste raw data here.
+Key Stats for TPC Sawgrass
+Strokes-gained approach over last 24 rounds
+At a positional golf course, you always need to be able to both take advantage of good spots off the tee, but also make something happen when that’s not the case. So, naturally, we’re giving strokes-gained approach its weekly love as a key factor in the model. 
+
+Austin Smotherman (+1.177)
+Si Woo Kim (1.120)
+Shane Lowry (1.115)
+Collin Morikawa (0.982)
+Zecheng Dou (0.910)
+Strokes-gained around the green over last 24 rounds
+While the ever-important approach play matters, finding ways to save a score when you miss the green is just as important. So, much to my chagrin, we have to weight around-the-green play pretty heavily for the second straight week. 
+
+Christiaan Bezuidenhout (+0.664)
+Jason Day (0.617)
+Hideki Matsuyama (0.607)
+Justin Thomas (0.552)
+Stephan Jaeger (0.551)
+Fairways Gained over the last 24 rounds
+There’s more than just finding the fairway at TPC Sawgrass as a positional golf course. Having said that, being in the short grass surely doesn’t hurt the cause, and we’re looking at fairways gained in relation to the field. 
+
+Joel Dahmen (+2.222)
+Andrew Putnam (1.981)
+Si Woo Kim (1.609)
+Lucas Glover (1.344)
+Matt Fitzpatrick (1.307)
+Birdie-or-Better Gained Percentage
+Scores can always vary at the Players, but you definitely need to rack up some birdies in relation to the field in order to win. So we have to take a look at the players who have been successful relative to the field in terms of circles on the scorecard. 
+
+Scottie Scheffler (1.541)
+Andrew Putnam (1.248)
+Rory McIlroy (1.243)
+Jacob Bridgeman (1.233)
+Rick Castillo (1.224)
+The Players Championship model rankings this week
+I honestly ended up baking more into the model this week than expected, but it’s to get a complete picture of the unique test that TPC Sawgrass provides. We start with strokes-gained approach over the last 24 rounds (20%) followed not far behind by strokes-gained around the Green in the last 24 (15%). We then get a solid blend of fairways gained, birdie-or-better gained percentage, and strokes-gained TPC Sawgrass over the last 24 rounds (10% each). We then sprinkle in a lot more with strokes-gained putting on Bermuda (8%) and strokes-gained par-5s (7%) before rounding out with bogey avoidance, good drive percentage, strokes-gained short courses (5% each) and then some Pete Dye comp courses with strokes-gained TPC River Highlands (3%) and Harbour Town (2%). Here’s how the Top 10 of the model shakes out after we plug in those numbers. 
+
+Rory McIlroy
+Tommy Fleetwood
+Scottie Scheffler
+Matt Fitzpatrick
+Si Woo Kim
+Christiaan Bezuidenhout
+Hideki Matsuyama
+Collin Morikawa
+Russell Henley
+Alex Noren
+News
+Mar 10, 2026, 10:40 AM
+McIlroy (back) isn't expected to travel to THE PLAYERS Championship until Wednesday, Todd Lewis of Golf Channel reports.
+ANALYSIS: McIlroy indicated to Lewis that his back spasms are still being stubborn and has delayed his trip to TPC Sawgrass until Wednesday as he gets treatment in South Florida. The defending champion withdrew prior to the start of the third round of the Arnold Palmer Invitational after tweaking his lower back during a practice session. Fantasy managers should exercise caution with McIlroy for the time being.
+
+Mar 9, 2026, 11:01 AM
+McIlroy (back) remains listed in the field for THE PLAYERS Championship this week.
+ANALYSIS: McIlroy withdrew from this past week's Arnold Palmer Invitational ahead of his third-round tee time due to muscle spasms in his lower back, but the early exit was deemed precautionary as he looks ahead to defending his titles at THE PLAYERS Championship and the Masters Tournament.
+
+Mar 7, 2026, 12:37 PM
+McIlroy withdrew before the third round of the Arnold Palmer Invitational due to a back injury, PGA Tour Communications reports.
+ANALYSIS: It is unknown how severe McIlroy's back injury is, but what is certain is that he will withdraw from the Arnold Invitational with a score of four-under par across three completed rounds in the tournament. McIlroy enters THE PLAYERS Championship next week with a questionable status, and that would be an unfortunate development for him as the reigning champion.

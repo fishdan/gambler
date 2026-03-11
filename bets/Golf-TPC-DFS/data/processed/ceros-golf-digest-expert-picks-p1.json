@@ -1,0 +1,100 @@
+{
+  "source_url": "https://view.ceros.com/golf-digest/expert-picks-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-2-1-1-1-1-1-1-1-1-1-1-108/p/1",
+  "doc_version_json_url": "http://media.ceros.com/golf-digest/doc-version-json/v11/experience-version-69b0c43c37c74.js",
+  "issue_title": "Players Championship picks 2026",
+  "published_at": "2026-03-11T01:24:12.000Z",
+  "page_id": "page-69b0c43c37c83",
+  "method": "Ceros doc-version text-component parse (no OCR)",
+  "expert_labels_detected": [
+    {
+      "name": "PAT MAYO",
+      "y": 390
+    },
+    {
+      "name": "KEITH STEWART",
+      "y": 549
+    },
+    {
+      "name": "STEVE HENNESSEY",
+      "y": 706
+    },
+    {
+      "name": "CHRIS POWERS",
+      "y": 867
+    },
+    {
+      "name": "RYAN NOONAN",
+      "y": 1036
+    },
+    {
+      "name": "ANDY LACK",
+      "y": 1195
+    }
+  ],
+  "records": [
+    {
+      "row_index": 1,
+      "row_y": 300,
+      "expert": "Unknown (likely top-row expert)",
+      "pick_to_win": "SI WOO KIM (24-1)",
+      "dark_horse": "NICOLAI HOJGAARD (86-1)",
+      "player_fading": "LUDVIG ABERG (20-1)",
+      "pick_top_10": "SEPP STRAKA (+495)",
+      "matchups": "PENDRITH (-105) OVER  BEZUIDENHOUT"
+    },
+    {
+      "row_index": 2,
+      "row_y": 464,
+      "expert": "PAT MAYO",
+      "pick_to_win": "COLLIN MORIKAWA (+2050)",
+      "dark_horse": "CHRIS GOTTERUP (50-1)",
+      "player_fading": "SI WOO KIM (25-1)",
+      "pick_top_10": "VIKTOR HOVLAND (+400)",
+      "matchups": "SCOTT (-112) OVER GRIFFIN"
+    },
+    {
+      "row_index": 3,
+      "row_y": 622,
+      "expert": "KEITH STEWART",
+      "pick_to_win": "COLLIN MORIKAWA (+2050)",
+      "dark_horse": "ADAM SCOTT (70-1)",
+      "player_fading": "RORY MCILROY (14-1)",
+      "pick_top_10": "JAKE KNAPP (+490)",
+      "matchups": "KNAPP (-105) OVER MACINTYRE"
+    },
+    {
+      "row_index": 4,
+      "row_y": 781,
+      "expert": "STEVE HENNESSEY",
+      "pick_to_win": "HIDEKI MATSUYAMA (37-1)",
+      "dark_horse": "BROOKS KOEPKA (65-1)",
+      "player_fading": "RORY MCILROY (14-1)",
+      "pick_top_10": "JAKE KNAPP (+490)",
+      "matchups": "FOWLER (-110) OVER LOWRY"
+    },
+    {
+      "row_index": 5,
+      "row_y": 951,
+      "expert": "CHRIS POWERS",
+      "pick_to_win": "TOMMY FLEETWOOD (27-1)",
+      "dark_horse": "DANIEL BERGER (60-1)",
+      "player_fading": "PATRICK CANTLAY (50-1)",
+      "pick_top_10": "SI WOO KIM (+250)",
+      "matchups": "STRAKA (-134) OVER KOEPKA"
+    },
+    {
+      "row_index": 6,
+      "row_y": 1113,
+      "expert": "RYAN NOONAN",
+      "pick_to_win": "LUDVIG ABERG (27-1)",
+      "dark_horse": "COREY CONNERS (94-1)",
+      "player_fading": "RORY MCILROY (14-1)",
+      "pick_top_10": "ALEX NOREN (+650)",
+      "matchups": "CLARK (+115) OVER THOMAS"
+    }
+  ],
+  "notes": [
+    "First row has no visible left-column expert name text in this page payload; marked Unknown.",
+    "Rows are extracted from pick_to_win column geometry and aligned across columns by y coordinate."
+  ]
+}

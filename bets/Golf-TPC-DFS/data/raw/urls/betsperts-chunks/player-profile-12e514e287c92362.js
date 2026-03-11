@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[7881],{36907:function(n,_,u){(window.__NEXT_P=window.__NEXT_P||[]).push(["/golfer/player-profile",function(){return u(14880)}])}},function(n){n.O(0,[804,9661,6514,8735,2136,8808,6694,4880,2888,9774,179],function(){return n(n.s=36907)}),_N_E=n.O()}]);

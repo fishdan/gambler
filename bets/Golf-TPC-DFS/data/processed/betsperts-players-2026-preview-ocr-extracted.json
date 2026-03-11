@@ -1,0 +1,141 @@
+{
+  "source_url": "https://betspertsgolf.com/golf-betting/the-players-championship-at-tpc-sawgrass-2026-preview",
+  "title": "THE PLAYERS Championship at TPC Sawgrass – 2026 Preview",
+  "published_at": "2026-03-09T13:43:33",
+  "ocr_images_total": 17,
+  "ocr_images_with_text": 10,
+  "ocr_images_failed": [
+    {
+      "file": "Screenshot-2026-03-09-091639.png",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/Screenshot-2026-03-09-091639.png",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "Screenshot-2026-03-09-093445.png",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/Screenshot-2026-03-09-093445.png",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "Screenshot-2026-03-09-093822.png",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/Screenshot-2026-03-09-093822.png",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "Screenshot-2026-03-09-093948.png",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/Screenshot-2026-03-09-093948.png",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "Screenshot-2026-03-09-094113.png",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/Screenshot-2026-03-09-094113.png",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "download-22.jpg",
+      "url": "https://api.betspertsgolf.com/raw-forum/wp-content/uploads/2026/03/download-22.jpg",
+      "error": "'str' object has no attribute 'get'"
+    },
+    {
+      "file": "HCwoO_fXkAMeZfI",
+      "url": "https://pbs.twimg.com/media/HCwoO_fXkAMeZfI?format=jpg&name=small",
+      "error": "'str' object has no attribute 'get'"
+    }
+  ],
+  "course_facts": {
+    "Tournament": "The PLAYERS Championship (1982-2025)",
+    "Setup": "Par 72, 7,352 yds",
+    "Location/Region": "Florida/Southeast",
+    "Season": "Florida Swing",
+    "Event Type": "36-hole Cut/123-Player Field",
+    "Course Type": "Parkland/Stadium",
+    "Architect": "Pete Dye (1980)",
+    "Redesign": "Pete Dye/Steve Wenzloff (2016)",
+    "Course Length": "Short (102.1 yds/par)",
+    "Course Length Rank": "18th shortest/44",
+    "Elevation": "22 feet",
+    "Elevation Rank": "9th lowest/44",
+    "Bunkers": "94",
+    "Bunkers Rank": "2nd most/44",
+    "Water Danger Holes": "16",
+    "Water Danger Holes Rank": "1st most/44",
+    "Score RTP": "+0.27",
+    "Difficulty Rank": "10th toughest/44",
+    "Fairways": "Ryegrass (overseed)",
+    "AVG Fairway Width": "30.5 yds",
+    "AVG Fairway Width Rank": "12th narrowest/37",
+    "Rough": "Ryegrass 4° (overseed)",
+    "Rough Length": "Long",
+    "Greens": "Poa Trivialis",
+    "Greens Size": "5,500 square feet",
+    "Greens Size Rank": "13th smallest/44",
+    "Greens Stimpmeter": "13",
+    "Greens Speed": "Fast",
+    "Correlated Courses": "PGA National, Innisbrook, PGA West Stadium, Sedgefield, TPC River Highlands,"
+  },
+  "weather_windows_text": {
+    "Screenshot-2026-03-08-223126.png": "Thursday, Mar 12\n2 AM\nA\n16\n5 AM\n8\n17\n8 AM\n16\n68\n68\n66\n11 AM\n8\n13\n73\n2 PM\nA\n16\n77\n5 PM\n6\n15\n0.02\n77\n8 PM\n5\n14\n0.03\n72\n11PM\n15\n23\n00\n0.09\n64\nFriday, Mar 13\n2 AM\n14\n23\n000\n0.22\n64\n5 AM\n8 AM\n11 AM\n9\n14\n000\n0.31\n64\n3\n64\n68\n2 PM\n9\n68\n5 PM\n13\n15\n66\n8 PM\n20\n29\n61\n11 PM\n14\n22\n61",
+    "Screenshot-2026-03-08-223148.png": "Saturday, Mar 14\n2 AM\n5 AM\n12\n18\n63\n13\n20\n63\n8 AM\n12\n17\n63\n11 AM\n15\n18\n64\n2 PM\n13\n16\n68\n5 PM\n9\n12\n66\n8 PM\n12\n63\nSunday, Mar 15\n11 PM\n2 AM\n5 AM\n8\n15\n9\n8 AM\n63\n61\n61\n10\n61\n11 AM\n12\n70\n2 PM\n8\n9\n72\n5 PM\nA\n9\n9\n72\n8 PM\n9\n16\n66\n11 PM\n7\n15\n66"
+  },
+  "off_the_tee_comparison": [
+    {
+      "stat": "SG: OTT per drive",
+      "tour_average": "0.000",
+      "tpc_sawgrass_2021_2025": "-0.068",
+      "relative_difference": "-61.8%"
+    },
+    {
+      "stat": "Good Drive %",
+      "tour_average": "81.5",
+      "tpc_sawgrass_2021_2025": "78.8",
+      "relative_difference": "-12.3%"
+    },
+    {
+      "stat": "Driving Distance (yds)",
+      "tour_average": "291.9",
+      "tpc_sawgrass_2021_2025": "284.6",
+      "relative_difference": "-24.3%"
+    },
+    {
+      "stat": "Driver Usage %",
+      "tour_average": "68.9",
+      "tpc_sawgrass_2021_2025": "60.9",
+      "relative_difference": "-17.8%"
+    },
+    {
+      "stat": "Drives 320+ Yds %",
+      "tour_average": "14.5",
+      "tpc_sawgrass_2021_2025": "5.4",
+      "relative_difference": "-70.0%"
+    },
+    {
+      "stat": "Driving Accuracy %",
+      "tour_average": "60.5",
+      "tpc_sawgrass_2021_2025": "59.5",
+      "relative_difference": "-2.5%"
+    },
+    {
+      "stat": "Missed Fairway Penalty (per hole)",
+      "tour_average": "0.36",
+      "tpc_sawgrass_2021_2025": "0.47",
+      "relative_difference": "30.6%"
+    },
+    {
+      "stat": "Rough Penalty (per hole)",
+      "tour_average": "0.27",
+      "tpc_sawgrass_2021_2025": "0.38",
+      "relative_difference": "44.0%"
+    },
+    {
+      "stat": "Distance From Edge of Fairway (ft)",
+      "tour_average": "27.7",
+      "tpc_sawgrass_2021_2025": "27.6",
+      "relative_difference": "-0.7%"
+    },
+    {
+      "stat": "Fairway Width (yds)",
+      "tour_average": "34.5",
+      "tpc_sawgrass_2021_2025": "30.5",
+      "relative_difference": "-16.0%"
+    }
+  ]
+}
