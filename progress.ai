@@ -57,3 +57,12 @@ Key data added: PGA TOUR stat pages (120, 122, 142, 153, 156, 352); CBS preview 
 Key factors: Birdie upside + scoring average + Sawgrass fit + cut/finish equity + expert/model consensus; explicit injury risk discount for Rory pending final status.
 Decisions/notes: Built structured processed files for all sources, including OCR and JSON parses; wrote ranked factors framework; generated risk-adjusted 6-golfer recommendation with conditional Rory swap.
 Output summary: Final recommendation and scenario logic saved to bets/Golf-TPC-DFS/analysis/final.md.
+
+Date: 2026-12-03
+Bet: n/a (repository workflow)
+Goal: Add the machine check-in hook step to start.ai.
+Key data added: scripts/check-checkin-hook.sh and .ps1 (copied from fishdan-terraform main).
+Key factors: n/a
+Decisions/notes: Hook section added at session start in start.ai. Spec: specs/002-machine-checkin-hook.md.
+Output summary: Session startup now includes the machine check-in hook check.
+
